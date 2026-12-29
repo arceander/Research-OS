@@ -31,7 +31,7 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 |---|---|---|
 | P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
 | P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
-| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas y esquema del perfil Core sintético propuestos (P-009); contratos físicos de módulos pendientes (Fase 5). |
+| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas y esquema del perfil Core sintético propuestos (P-009); contratos físicos del perfil sintético aprobados (D-022/D-023); generalización y validación integral pendientes. |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Flujo de P-010 aprobado (D-020); detección/preparación sintética local. Validación efectiva pendiente (fase 8 y antes de uso real). |
 | P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas iniciales de concurrencia Git local y permisos/continuidad simulados documentadas; pruebas remotas y entre IA pendientes (Fase 8). |
 | P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
@@ -86,6 +86,23 @@ P-009 compara Markdown puro, JSON puro e híbrido; recomienda el híbrido por le
 **D-021 (resuelve P-011; 2026-12-29):** el mantenedor aprobó explícitamente Agent Protocol v0.1, con autonomía delimitada, supervisión humana de acciones críticas, concurrencia y traspaso mediante fuentes canónicas. Se conserva la revisión 0.1.0-draft.1 aprobada, sin certificar interoperabilidad o permisos efectivos. P-005 continúa pendiente de pruebas remotas y entre asistentes.
 
 Evidencia de D-020/D-021: confirmación expresa del mantenedor de aprobación y pausa antes de la siguiente fase e integración del [PR #4](https://github.com/arceander/Research-OS/pull/4). Se cierra fase 4 en el alcance sintético demostrado; 62/62 pruebas registradas. Fase 5 queda como próximo incremento, **no iniciada** hasta nueva instrucción. No se declara una release funcional.
+
+## Propuestas de módulos (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-012 | Aprobar [contrato común de módulo y perfil](../modules/README.md) 0.1.0-draft.1: extensiones declarativas, autoridades aisladas, contrato congelado con huella, decisiones Core para ciclo de vida y comparación de instantáneas; preservar esquema del Core original. | Resuelta por D-022. |
+| P-013 | Aprobar seis primeros módulos (D-012); cinco independientes y Mixed Methods dependiente de Quantitative y Qualitative en esta revisión; registros estructurados por tipo y enlaces a decisiones/evidencias. | Resuelta por D-023. |
+
+Alternativas: carpetas sin contrato, plugins ejecutables o contrato declarativo. Se recomienda la última por portabilidad, mínima carga y menor superficie de ejecución. La dependencia mixta obligatoria facilita probar integración en esta primera revisión; no prescribe un diseño científico universal. El perfil admite retiro sin borrado automático, y bloquea dependientes activos; no modifica versiones ni permisos. El contrato común puede evolucionar previa revisión; Custom y migraciones quedan fuera de este laboratorio. P-003 se concreta en el alcance físico sintético aprobado; la generalización sigue abierta.
+
+Evidencia: [informe](MODULE_TEST_REPORT.md), 39 pruebas nuevas + 62 regresiones. Perfil sintético, no certificación, autorización de tratamiento ni prueba de herramientas científicas; fases 6 y 8 posteriores. El mantenedor ha aprobado expresamente ambas propuestas y solicitado integrarlas en main, dejando la fase 6 para una nueva conversación.
+
+**D-022 (resuelve P-012; 2026-12-29):** el mantenedor aprueba el contrato común declarativo y el perfil de extensión 0.1.0-draft.1, con autoridades aisladas, versiones fijadas, huella de contrato, decisiones Core para ciclo de vida y comparación de instantáneas. Se conserva el esquema original y la revisión ensayada; no implica conformidad o autorización de uso real.
+
+**D-023 (resuelve P-013; 2026-12-29):** el mantenedor aprueba seis módulos opcionales y combinables; cinco independientes y Mixed Methods dependiente de Quantitative y Qualitative en esta revisión inicial. No impone un diseño metodológico universal. Se mantienen los límites del laboratorio.
+
+Evidencia de D-022/D-023: aprobación expresa del mantenedor e instrucción de integración del [PR #5](https://github.com/arceander/Research-OS/pull/5); [informe de pruebas](MODULE_TEST_REPORT.md), 101/101 pruebas superadas en la revisión probada. Fase 5 cerrada en alcance sintético; fase 6 no iniciada hasta nueva instrucción. No se publica release.
 
 ## Procedimiento de evolución
 

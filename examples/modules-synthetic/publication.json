@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "id": "publication:001",
+      "kind": "manuscript",
+      "fields": {
+        "working_title": "Tarjetas ficticias",
+        "stage": "Borrador interno"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "publication:002",
+      "kind": "contribution",
+      "fields": {
+        "role": "ROLE-RESEARCHER",
+        "description": "Responsabilidad humana simulada"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "publication:003",
+      "kind": "claim",
+      "fields": {
+        "claim": "El ejemplo vincula referencias",
+        "qualification": "No es resultado de investigación"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "publication:004",
+      "kind": "review",
+      "fields": {
+        "comment": "Comprobar referencias",
+        "response": "Pendiente de revisión humana"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    }
+  ]
+}

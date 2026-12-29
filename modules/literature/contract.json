@@ -1,0 +1,52 @@
+{
+  "id": "literature",
+  "version": "0.1.0-draft.1",
+  "title": "Literature Review",
+  "purpose": "Inventario bibliográfico, búsquedas, cribado y síntesis por referencias.",
+  "standard_versions": [
+    "0.1.0"
+  ],
+  "core_versions": [
+    "0.1.0-draft.1"
+  ],
+  "profile": "0.1.0-draft.1",
+  "compatibility_evidence": "development/MODULE_TEST_REPORT.md",
+  "dependencies": {},
+  "authority": "module.literature",
+  "inputs": [
+    "decisions",
+    "evidence",
+    "module references (optional unless explicitly required)"
+  ],
+  "output": "modules/literature/records.json",
+  "permissions_requested": [
+    "read:decisions",
+    "read:evidence",
+    "read:module.literature",
+    "record_progress:module.literature"
+  ],
+  "sensitivity": "synthetic-only; no real records, credentials, personal or pseudonymized data",
+  "validation": "common contract, type fields, unique IDs, references and dependencies; no scientific verification",
+  "activation": "review compatibility and scope; record approved synthetic Core decision; validate complete candidate before use",
+  "retirement": "retain contract and records; block active dependents; record approved decision; no automatic deletion",
+  "recovery": "restore authorized snapshot; validate versions, digest, links and lifecycle",
+  "record_kinds": {
+    "search": {
+      "source": "Fuente consultada",
+      "query": "Estrategia de búsqueda",
+      "date": "Fecha ISO o desconocida justificada"
+    },
+    "reference": {
+      "citation": "Referencia identificable",
+      "locator": "Identificador bibliográfico admisible o referencia opaca"
+    },
+    "screening": {
+      "criterion": "Criterio aplicado",
+      "outcome": "Resultado y razón"
+    },
+    "synthesis": {
+      "finding": "Síntesis provisional",
+      "limitations": "Límites y discrepancias"
+    }
+  }
+}

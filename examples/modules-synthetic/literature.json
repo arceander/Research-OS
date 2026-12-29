@@ -1,0 +1,69 @@
+{
+  "records": [
+    {
+      "id": "literature:001",
+      "kind": "search",
+      "fields": {
+        "source": "Catálogo ficticio",
+        "query": "tarjetas AND formas",
+        "date": "2026-12-29"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "literature:002",
+      "kind": "reference",
+      "fields": {
+        "citation": "Manual inventado de tarjetas (sin referencia real)",
+        "locator": "SYN-REF-001"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "literature:003",
+      "kind": "screening",
+      "fields": {
+        "criterion": "Representación de formas",
+        "outcome": "Incluida como material ficticio"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "literature:004",
+      "kind": "synthesis",
+      "fields": {
+        "finding": "Las tarjetas admiten clasificación geométrica",
+        "limitations": "Inventario artificial; no evidencia científica"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    }
+  ]
+}

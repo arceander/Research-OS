@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "id": "mixed:001",
+      "kind": "integration",
+      "fields": {
+        "design": "Comparación de conteos y clasificación",
+        "relationship": "Complementariedad ilustrativa",
+        "limitations": "No constituye un estudio mixto"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [
+        "quantitative:004",
+        "qualitative:004"
+      ],
+      "status": "draft"
+    }
+  ]
+}

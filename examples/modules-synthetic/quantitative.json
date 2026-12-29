@@ -1,0 +1,69 @@
+{
+  "records": [
+    {
+      "id": "quantitative:001",
+      "kind": "instrument",
+      "fields": {
+        "instrument": "Inventario de tarjetas",
+        "version": "SYN-1"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "quantitative:002",
+      "kind": "variable",
+      "fields": {
+        "name": "forma",
+        "definition": "Categoría geométrica",
+        "scale": "Nominal"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "quantitative:003",
+      "kind": "analysis",
+      "fields": {
+        "method": "Conteo descriptivo",
+        "script": "Plan manual ficticio"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "quantitative:004",
+      "kind": "result",
+      "fields": {
+        "estimate": "Categorías de formas del inventario",
+        "uncertainty": "Sin inferencia; ejemplo de enlace"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "records": [
+    {
+      "id": "design:001",
+      "kind": "question",
+      "fields": {
+        "question": "¿Cómo clasificar tarjetas ficticias?",
+        "objective": "Describir las formas"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "design:002",
+      "kind": "method",
+      "fields": {
+        "approach": "Clasificación descriptiva",
+        "sampling": "Inventario artificial completo"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "design:003",
+      "kind": "ethics",
+      "fields": {
+        "review": "Caso sintético, sin participantes",
+        "constraints": "No usar datos reales"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    }
+  ]
+}

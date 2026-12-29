@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "id": "qualitative:001",
+      "kind": "collection",
+      "fields": {
+        "protocol": "Lectura del inventario ficticio",
+        "corpus": "EV-001"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "qualitative:002",
+      "kind": "code",
+      "fields": {
+        "label": "forma geométrica",
+        "definition": "Etiqueta de categoría geométrica"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "qualitative:003",
+      "kind": "memo",
+      "fields": {
+        "interpretation": "Separar formas de colores",
+        "limitations": "No corpus humano"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    },
+    {
+      "id": "qualitative:004",
+      "kind": "finding",
+      "fields": {
+        "theme": "Distinción por forma",
+        "counterexample": "Colores no interpretados"
+      },
+      "decision_refs": [
+        "DEC-001"
+      ],
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "module_refs": [],
+      "status": "draft"
+    }
+  ]
+}
