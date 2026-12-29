@@ -1,0 +1,16 @@
+Research-OS — Política de licencias / Licensing policy
+Aprobada el 29 de diciembre de 2026.
+
+1. Documentación, especificaciones y plantillas textuales originales: Creative Commons Attribution 4.0 International (CC BY 4.0; SPDX: CC-BY-4.0).
+   Texto: LICENSES/CC-BY-4.0.txt
+   URL: https://creativecommons.org/licenses/by/4.0/
+
+2. Código fuente, scripts, esquemas ejecutables, herramientas y ejemplos de código originales: Apache License, Version 2.0 (SPDX: Apache-2.0).
+   Texto: LICENSES/Apache-2.0.txt
+   URL: https://www.apache.org/licenses/LICENSE-2.0
+
+El aviso específico de un archivo prevalece para identificar su licencia; en archivos mixtos, la documentación original sigue CC BY 4.0 y los fragmentos de código originales siguen Apache-2.0, salvo aviso específico. Mantener avisos de licencia y atribución al reutilizar. Antes de distribuir software, incluir el texto Apache-2.0 y los avisos aplicables. Esta política no concede derechos sobre contenido de terceros ni derechos que los titulares del proyecto no posean.
+
+Los datos, manuscritos, resultados y otros contenidos propios de instancias de investigación NO quedan licenciados por este archivo. Cada instancia determina sus derechos, condiciones de tratamiento y distribución; la licencia del material de Research-OS reutilizado se mantiene. No se concede autorización para tratar datos personales ni para acceder a sistemas. No se declara licencia de dependencias o marcas de terceros.
+
+La licencia no equivale a una release validada. Para citar, identificar Research-OS y la versión o commit utilizado; para la atribución, conservar los avisos de los autores y colaboradores cuando proceda.

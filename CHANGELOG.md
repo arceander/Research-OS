@@ -2,6 +2,18 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Fundamentación aprobada
+
+- El mantenedor aprobó el Core mínimo, CC BY 4.0 para documentación y Apache-2.0 para software, y Design Science Research como metodología (D-015–D-017).
+- Se incorporaron avisos y textos de licencia y se cerró la Fase 1; Fase 2 pendiente de ejecución. Sin release funcional ni afirmación de conformidad.
+
+## 2026-12-29 — Fundamentación (propuesta en revisión)
+
+- Incorporación de [FOUNDATION.md](development/FOUNDATION.md): revisión exploratoria, matriz de soluciones, alternativas arquitectónicas, licencias y requisitos candidatos con referencias verificables.
+- Propuesta de 14 requisitos candidatos trazados a escenarios sintéticos y de un alcance mínimo sin dependencia obligatoria de herramientas externas avanzadas.
+- Comparación de licencias y propuesta de DSR/FEDS para futura evaluación; decisiones humanas pendientes, sin licencia adoptada ni prueba de conformidad.
+- Actualización del estado operativo y registro de propuestas. Fase 1 pendiente de revisión; no se inicia Specification ni Core en este incremento.
+
 ## 2026-12-29 — Inicialización documental
 
 - Aprobación del Master Plan v0.1 y registro inicial de decisiones de diseño.
