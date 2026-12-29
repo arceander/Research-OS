@@ -1,0 +1,67 @@
+{
+  "instance_id": "SYN-GEOMETRIC-CARDS",
+  "kind": "synthetic",
+  "visibility": "public-synthetic-example",
+  "default_instance_visibility": "private",
+  "standard": {
+    "version": "0.1.0",
+    "source": "https://github.com/arceander/Research-OS/blob/f27732e79875abb90d509777a6ee2cfbd46fb968/specification/SPECIFICATION.md"
+  },
+  "core_version": "0.1.0-draft.1",
+  "modules": [],
+  "custom_extensions": [],
+  "authorities": {
+    "manifest": "manifest.json",
+    "entry": "AGENTS.md",
+    "guide": "README.md",
+    "state": "state.json",
+    "decisions": "decisions.json",
+    "evidence": "evidence.json",
+    "governance": "manifest.json#/governance"
+  },
+  "governance": {
+    "mode": "synthetic-policy-only",
+    "roles": [
+      {
+        "id": "ROLE-RESEARCHER",
+        "responsibility": "Responsabilidad ficticia de decisiones del ejemplo",
+        "kind": "human-role-simulated"
+      },
+      {
+        "id": "ROLE-ASSISTANT",
+        "responsibility": "Asistencia simulada sin autoridad científica",
+        "kind": "assistant-role-simulated"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "ROLE-ASSISTANT",
+        "resource": "state",
+        "action": "read",
+        "scope": "Solo ejemplo sintético"
+      },
+      {
+        "role": "ROLE-ASSISTANT",
+        "resource": "decisions",
+        "action": "propose",
+        "scope": "Propuestas sin aprobación"
+      },
+      {
+        "role": "ROLE-RESEARCHER",
+        "resource": "state",
+        "action": "record_progress",
+        "scope": "Ejemplo sintético"
+      }
+    ],
+    "initialization_approval": {
+      "role": "ROLE-RESEARCHER",
+      "date": "2026-12-29",
+      "record_ref": "EV-001"
+    },
+    "transfer_policy": "Solo material ficticio; no transferir información incierta o de riesgo; ninguna publicación adicional sin autorización.",
+    "retention_policy": "Conservar ejemplo y cambios de prueba en copia local; no usar información real.",
+    "incident_policy": "Detener transferencia y notificar al responsable si aparece información no admisible.",
+    "recovery_policy": "Restaurar una copia íntegra de la carpeta sintética y comprobar referencias/checksums.",
+    "critical_actions_policy": "Cambios consolidados, publicación, transferencia sensible, permisos y borrado requieren revisión humana y comprobación técnica; no implementadas aquí."
+  }
+}
