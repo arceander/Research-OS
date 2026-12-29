@@ -10,7 +10,7 @@ import sys
 
 from template_pack import IDS, ROOT, create, digest, load
 
-VERSION = "0.1.0-draft.1"
+VERSION = "0.1.0-draft.2"
 APPROACHES = ("core", "quantitative", "qualitative", "mixed", "other", "undecided")
 NEEDS = ("literature", "design", "publication")
 CAPABILITIES = ("consultative", "documentary", "scientific", "operational", "proactive")
