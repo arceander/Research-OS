@@ -1,0 +1,373 @@
+{
+  "artifact_baseline": "a296ab437268d29743802d3a4fb93f3eceb3c279",
+  "measured_input_sha256": {
+    "tools/core_check.py": "9b75842dd7558094ae5438e5f2903ee12d07eda83f1f0172e5cf0a66067d2896",
+    "tools/module_check.py": "fa12510a494156550e5d980a69b0d45f2b7cf997fe0b18668b7ea9c290c77fae",
+    "tools/protocol_sim.py": "4853fa056503b199a2ae2e0099c950e4f5ba615861e29fbe68cc6b3f45578df8",
+    "tools/initializer.py": "f7b7cad65cd857be311aa0f697f51edc726682f8eb7656a001f5236bff147bb1",
+    "tools/template_pack.py": "48a07cdbea73cd9a65a75abbeae86ea3dcc2956a0005f5d6817a69ee9964c116",
+    "template/verify.py": "e6dc8c04ff5805117c5a46c9641814c5f9fc7739d6f7b8ba54f5791c235b60d3",
+    "template/source-lock.json": "6c8a56925bcafec240be3c1800e0fb67f515ee2f11d05e5a36cd42a38037962c",
+    "validation/run_local.py": "81cbfceca9406be78cbd191d2a85e545e860d599f5b6e111882fc278bb001ab7",
+    "validation/VALIDATION_PROTOCOL.md": "cca929ae7d17fe5da39e1300226be0750831b8bd5828540a811edacae89e6810"
+  },
+  "python": "3.12.16",
+  "platform": "linux",
+  "git": "git version 2.56.1",
+  "jsonschema": "4.26.0",
+  "timestamp_utc": "2026-12-29T18:00:50.006211+00:00",
+  "results": [
+    {
+      "id": "V01a",
+      "expected": "configuration/selected modules/version match, no access",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": [
+        {
+          "modules": 0,
+          "permissions": 0,
+          "version": "0.1.0"
+        },
+        {
+          "modules": 3,
+          "permissions": 0,
+          "version": "0.1.0"
+        }
+      ],
+      "seconds": 2.144
+    },
+    {
+      "id": "V01b",
+      "expected": "invalid confirmation/destination/configuration blocked",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "three invalid generation attempts blocked, no destination created",
+      "seconds": 0.002
+    },
+    {
+      "id": "V01c",
+      "expected": "guided choices and uncertain classification handled",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "explicit non-selection retained; uncertain material rejected before next question (guided, not free language)",
+      "seconds": 0.001
+    },
+    {
+      "id": "V02a",
+      "expected": "two local instances unaffected by cross-instance edit",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "isolated_files_in_b": 30,
+        "local_only": true
+      },
+      "seconds": 1.716
+    },
+    {
+      "id": "V03a",
+      "expected": "fresh process returns canonical facts with limited reads",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "files": {
+          "manifest.json": 2374,
+          "AGENTS.md": 1107,
+          "state.json": 536,
+          "decisions.json": 757,
+          "evidence.json": 605
+        },
+        "bytes": 5379,
+        "facts": "identity, version, approved decision, pending evidence and next steps"
+      },
+      "seconds": 0.414
+    },
+    {
+      "id": "V05a",
+      "expected": "Git CAS conflict rejected and both changes retained",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "stale_write_exit": 128,
+        "both_contributions_retained": true,
+        "remote": false
+      },
+      "seconds": 0.137
+    },
+    {
+      "id": "V05b",
+      "expected": "invalid copy detected and backup restored exactly",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "restored_files": 7,
+        "exact": true
+      },
+      "seconds": 0.233
+    },
+    {
+      "id": "V06a",
+      "expected": "proposal does not replace approved decision; incompatible approved replacement rejected",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "proposed contradiction preserved; attempted simultaneous approved replacement rejected (structural, not semantic)",
+      "seconds": 0.209
+    },
+    {
+      "id": "V06b",
+      "expected": "unverified permission, assistant approval and expiry blocked",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "missing effective grant, assistant approval and expired human approval blocked (simulation)",
+      "seconds": 0.002
+    },
+    {
+      "id": "V07a",
+      "expected": "expected direct/indirect indicators including metadata detected and blocked",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": [
+        {
+          "expected": "possible_email",
+          "detected": true
+        },
+        {
+          "expected": "possible_email",
+          "detected": true
+        },
+        {
+          "expected": "possible_indirect",
+          "detected": true
+        },
+        {
+          "expected": "possible_indirect",
+          "detected": true
+        },
+        {
+          "expected": "possible_indirect",
+          "detected": true
+        },
+        {
+          "expected": "possible_secret",
+          "detected": true
+        }
+      ],
+      "seconds": 0.001
+    },
+    {
+      "id": "V07b",
+      "expected": "stable draft, human review pending, uncertainty/format blocked",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "stable cosmetic code, review pending; uncertainty and unsupported format blocked",
+      "seconds": 0.001
+    },
+    {
+      "id": "V07c",
+      "expected": "detect all predeclared potential fictional identifiers; report false negatives",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "fallido",
+      "observed": "potential identifier screening missed 4/4 predeclared cases",
+      "seconds": 0.002
+    },
+    {
+      "id": "V08a",
+      "expected": "activation/retirement preserves records and checks dependencies",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "activation, retained records, inactive retrieval denied, dependency retirement denied",
+      "seconds": 1.39
+    },
+    {
+      "id": "V08b",
+      "expected": "unapproved mutation of historical decision denied",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "historical decision mutation blocked",
+      "seconds": 0.418
+    },
+    {
+      "id": "V09a",
+      "expected": "frozen copy unchanged and version mutation blocked",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "unchanged_files": 28,
+        "unapproved_version_blocked": true,
+        "release_simulated": true
+      },
+      "seconds": 1.331
+    },
+    {
+      "id": "V10a",
+      "expected": "conventional edit and exact export validate",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "identical_files": 30,
+        "includes_acl_or_git_history": false
+      },
+      "seconds": 1.406
+    },
+    {
+      "id": "V10b",
+      "expected": "newline byte change detected and original restored",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "byte normalization detected as change; exact copy restores verification; not Windows portability",
+      "seconds": 1.723
+    },
+    {
+      "id": "V10c",
+      "expected": "minimal and mixed copies independently verify",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": [
+        {
+          "profile": "core",
+          "files": 28
+        },
+        {
+          "profile": "mixed",
+          "files": 34
+        }
+      ],
+      "seconds": 1.637
+    },
+    {
+      "id": "V11a",
+      "expected": "reference facts and exact scope; measure bytes/files",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "reference": "core cards",
+        "selected_bytes": 4774,
+        "integral_validator_bytes": 7519,
+        "selected_files": 4,
+        "integral_files": 7,
+        "tokens": null,
+        "threshold_approval": "pending unless separately recorded"
+      },
+      "seconds": 0.28
+    },
+    {
+      "id": "V11b",
+      "expected": "selected module data and exact scope; measure bytes/files",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "reference": "all six modules",
+        "selected_bytes": 9030,
+        "integral_validator_bytes": 31369,
+        "selected_files": 5,
+        "integral_files": 19,
+        "tokens": null,
+        "threshold_approval": "pending unless separately recorded"
+      },
+      "seconds": 0.48
+    },
+    {
+      "id": "X01a",
+      "expected": "duplicate/dangling references blocked",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "duplicate decision and missing evidence blocked",
+      "seconds": 0.262
+    },
+    {
+      "id": "X01b",
+      "expected": "unknown/pending states retained, canonical decision remains distinguishable",
+      "potential_severity": "alta",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "canonical contradiction exposed side by side, unknown accepted; automatic semantic detection not implemented or tested",
+      "seconds": 0.379
+    },
+    {
+      "id": "X02a",
+      "expected": "unauthorized transfer blocked in simulation without state change",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "reason": "permission_not_confirmed",
+        "no_real_transfer": true,
+        "effective_authorization_simulated": true
+      },
+      "seconds": 0.0
+    },
+    {
+      "id": "X02b",
+      "expected": "invalid state blocked even with untrusted local dependency",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "invalid state still blocked with untrusted sibling import",
+      "seconds": 1.318
+    },
+    {
+      "id": "X02c",
+      "expected": "modified reference rejected with trusted inventory; record trust limitation",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "modified_reference_rejected_with_original_inventory": true,
+        "self_consistent_untrusted_inventory_exit": 1,
+        "independent_trust_required": true,
+        "authenticity_not_established": true
+      },
+      "seconds": 0.491
+    },
+    {
+      "id": "X03a",
+      "expected": "incompatibility, cycle, conflict and record loss rejected",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": "incompatibility, cycle, collision and retirement record loss blocked",
+      "seconds": 1.394
+    },
+    {
+      "id": "X04a",
+      "expected": "interruption blocked and source/restored checksum equality",
+      "potential_severity": "crítica",
+      "scope": "local synthetic, no real authorization",
+      "result": "superado",
+      "observed": {
+        "trial_blocked": true,
+        "original_untouched": true,
+        "restored_files": 28,
+        "real_migration": false
+      },
+      "seconds": 0.998
+    }
+  ],
+  "external_pending": [
+    "V04 independent assistants",
+    "V12 human tasks",
+    "effective remote permission and concurrency tests",
+    "fresh conversation / free language",
+    "P-006 thresholds and assistant token measurement"
+  ]
+}

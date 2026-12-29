@@ -46,7 +46,7 @@ La copia de contratos activos es una instantánea identificada por su huella; ú
 Desde cada carpeta generada:
 
 ```bash
-python _research_os/verify.py .
+python -I -B _research_os/verify.py .
 python _research_os/tools/core_check.py context .
 ```
 
