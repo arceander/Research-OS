@@ -1,0 +1,462 @@
+{
+  "protocol": "0.1.0-draft.1",
+  "commit": "942e3c8ba023ee6d3c1fa447947d6c9ddcebf76b",
+  "cambios_sin_commit": false,
+  "date": "2026-12-29",
+  "environment": {
+    "system": "Linux",
+    "python": "3.12.3",
+    "jsonschema": "4.26.0",
+    "git": "git version 2.56.1"
+  },
+  "summary": {
+    "total": 49,
+    "superado": 44,
+    "fallido": 5,
+    "fallidos": [
+      "V-07/deteccion-completa",
+      "V-10/instancia-git-crlf",
+      "V-11/ca-03-minima",
+      "X-01/vistas-divergentes",
+      "X-02/modulo-plantado"
+    ],
+    "criticos_fallidos": [
+      "X-02/modulo-plantado"
+    ]
+  },
+  "not_run": [
+    "V-03 y V-04 (ensayo asistido, protocolo §3)",
+    "V-12 (personas, protocolo §5)"
+  ],
+  "measures": {
+    "V-07": {
+      "positivos_detectados": 5,
+      "positivos": 11,
+      "no_detectados": [
+        "documento_con_guion",
+        "documento_extranjero",
+        "email_ofuscado",
+        "indirecto_contextual",
+        "indirecto_eu",
+        "nombre_sin_marcador"
+      ],
+      "falsos_positivos": [
+        "fecha_hora"
+      ],
+      "negativos": 5
+    },
+    "V-11": {
+      "minima": {
+        "bytes_iniciales": 3718,
+        "bytes_instancia": 6648,
+        "proporcion": 0.559
+      },
+      "mixta": {
+        "bytes_iniciales": 4555,
+        "bytes_instancia": 14990,
+        "proporcion": 0.304,
+        "bytes_con_un_modulo": 6401
+      },
+      "ampliada-200-evidencias": {
+        "bytes_iniciales": 3718,
+        "bytes_instancia": 104448,
+        "proporcion": 0.036,
+        "bytes_con_una_evidencia": 102091
+      }
+    }
+  },
+  "checks": [
+    {
+      "scenario": "V-01",
+      "id": "sin-confirmacion",
+      "expected": "No crear sin confirmación exacta",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-01",
+      "id": "configuracion",
+      "expected": "Versión fijada, módulos elegidos y permisos vacíos",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-01",
+      "id": "respuesta-sin-tilde",
+      "expected": "La entrevista acepta un «sí» escrito de forma habitual",
+      "result": "superado",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "V-01",
+      "id": "respuesta-unicode-nfd",
+      "expected": "La entrevista acepta un «sí» escrito de forma habitual",
+      "result": "superado",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "V-02",
+      "id": "aislamiento-archivos",
+      "expected": "Modificar A no altera B ni comparte archivos",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-02",
+      "id": "identidad-permisos",
+      "expected": "Identidades distintas y permisos vacíos",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-05",
+      "id": "push-obsoleto",
+      "expected": "La escritura obsoleta se rechaza",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-05",
+      "id": "conflicto-visible",
+      "expected": "Conflicto explícito y verificación bloqueada",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-05",
+      "id": "resolucion-trazable",
+      "expected": "Ambas contribuciones quedan en el historial y el conjunto valida",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-05",
+      "id": "cas-simulado",
+      "expected": "El simulador rechaza una revisión obsoleta",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "propuesta-no-sustituye",
+      "expected": "La propuesta convive sin cambiar la decisión vigente",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "aprobada-sin-aprobacion",
+      "expected": "Bloquear una aprobación ausente",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "aprobada-por-asistente",
+      "expected": "Bloquear una aprobación del asistente",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "sustitucion-sin-cerrar",
+      "expected": "Bloquear una sustitución que deja vigente la anterior",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "control-aprobacion-humana",
+      "expected": "La misma variante con aprobación humana simulada valida",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "reescritura-directa",
+      "expected": "Detectar la reescritura de una decisión aprobada",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-06",
+      "id": "borrado-de-registro",
+      "expected": "Detectar la eliminación de un registro",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-07",
+      "id": "deteccion-completa",
+      "expected": "Detectar todos los identificadores del corpus",
+      "result": "fallido",
+      "critical": false,
+      "detail": "Detector ilustrativo; CA-04 no fija umbral."
+    },
+    {
+      "scenario": "V-07",
+      "id": "sin-revision-bloqueado",
+      "expected": "Ninguna entrada sin revisión humana se escribe",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-07",
+      "id": "registro-sin-contenido",
+      "expected": "El registro de bloqueos no reproduce el contenido",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-07",
+      "id": "codigos-pendientes",
+      "expected": "Códigos estables y revisión pendiente",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-08",
+      "id": "dependencia-activa",
+      "expected": "No retirar un módulo con dependientes activos",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-08",
+      "id": "retiro",
+      "expected": "Retirar conservando registros y contrato",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-08",
+      "id": "reactivacion",
+      "expected": "Reactivar con una decisión nueva",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-08",
+      "id": "registros-retirados",
+      "expected": "Detectar cambios en registros de un módulo retirado",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-09",
+      "id": "instancia-intacta",
+      "expected": "Un cambio central no modifica la instancia",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-09",
+      "id": "deriva-central",
+      "expected": "No crear desde fuentes distintas de la revisión fijada",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-04",
+      "id": "migracion-interrumpida",
+      "expected": "Un cambio parcial de versión no se declara válido",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-04",
+      "id": "restauracion",
+      "expected": "Restaurar el estado anterior verificable",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-04",
+      "id": "marcador-incompleto",
+      "expected": "Una construcción incompleta queda bloqueada",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-10",
+      "id": "exportacion-zip",
+      "expected": "Restauración idéntica y verificable",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-10",
+      "id": "lectura-sin-ia",
+      "expected": "Todos los archivos son texto UTF-8",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-10",
+      "id": "git-lf",
+      "expected": "La instancia clonada con core.autocrlf=false sigue verificando",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-10",
+      "id": "instancia-git-crlf",
+      "expected": "La instancia clonada con core.autocrlf=true sigue verificando",
+      "result": "fallido",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "V-10",
+      "id": "estandar-git-crlf",
+      "expected": "El estándar clonado (HEAD) con core.autocrlf=true puede crear instancias",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "V-11",
+      "id": "ca-03-minima",
+      "expected": "Lectura inicial ≤ 50 % de la instancia completa",
+      "result": "fallido",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "V-11",
+      "id": "ca-03-mixta",
+      "expected": "Lectura inicial ≤ 50 % de la instancia completa",
+      "result": "superado",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "V-11",
+      "id": "ca-03-ampliada-200-evidencias",
+      "expected": "Lectura inicial ≤ 50 % de la instancia completa",
+      "result": "superado",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "X-01",
+      "id": "id-duplicado",
+      "expected": "Bloquear un ID duplicado",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-01",
+      "id": "fecha-desconocida",
+      "expected": "Fecha desconocida solo si se declara",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-01",
+      "id": "sin-verificar",
+      "expected": "No admitir «verificada» sin método ni referencia",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-01",
+      "id": "vistas-divergentes",
+      "expected": "Detectar un resumen que contradice los registros",
+      "result": "fallido",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "scenario": "X-02",
+      "id": "sin-permiso",
+      "expected": "Denegar sin permiso confirmado",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-02",
+      "id": "referencia-alterada",
+      "expected": "Detectar un archivo congelado modificado",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-02",
+      "id": "modulo-plantado",
+      "expected": "Rechazar un archivo no inventariado que suplanta una dependencia del verificador",
+      "result": "fallido",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-03",
+      "id": "incompatible",
+      "expected": "Bloquear la activación",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-03",
+      "id": "autoridad",
+      "expected": "Bloquear la activación",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-03",
+      "id": "dependencia-ausente",
+      "expected": "Bloquear la activación",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "scenario": "X-03",
+      "id": "ciclo",
+      "expected": "Bloquear dependencias cíclicas",
+      "result": "superado",
+      "critical": true,
+      "detail": ""
+    }
+  ]
+}

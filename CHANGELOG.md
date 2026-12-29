@@ -4,7 +4,7 @@ Este registro documenta cambios relevantes del desarrollo del estándar. No repr
 
 ## 2026-12-29 — Validación integral v0.1 (candidata en revisión)
 
-- Validation Protocol, matriz automática y [informe](development/VALIDATION_REPORT.md): 37/48 comprobaciones iniciales y 43/48 tras correcciones; 138/138 pruebas.
+- Validation Protocol, matriz automática y [informe](development/VALIDATION_REPORT.md): 37/48 comprobaciones iniciales y 44/49 tras correcciones y revisión; 140/140 pruebas.
 - Correcciones candidatas: `tools/history_check.py`, `.gitattributes` y respuesta «si»/NFD en el Initializer. Sin cambios en artefactos congelados.
 - Abierto: un fallo crítico (X-02); V-04 y V-12 no probados. P-018–P-020 pendientes; sin conformidad ni release.
 

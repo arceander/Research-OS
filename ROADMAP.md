@@ -94,8 +94,8 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 ## Fase 8: Validación integral — candidata en revisión
 
 - F8-01 — [Validation Protocol](validation/VALIDATION_PROTOCOL.md) con criterios fijados antes de ejecutar (P-018, pendiente).
-- F8-02 — Matriz automática `tools/validation_run.py`: 37/48 en la línea base y 43/48 tras correcciones.
-- F8-03 — Correcciones candidatas sin modificar artefactos congelados (P-019, pendiente); 138/138 pruebas.
+- F8-02 — Matriz automática `tools/validation_run.py`: 37/48 en la línea base y 44/49 tras correcciones y revisión.
+- F8-03 — Correcciones candidatas sin modificar artefactos congelados (P-019, pendiente); 140/140 pruebas.
 - F8-04 — [Informe](development/VALIDATION_REPORT.md) con resultados, limitaciones y repetición.
 - F8-05 — Pendiente: fallo crítico X-02, V-04 en entornos independientes, V-12 con personas y revisión del mantenedor.
 

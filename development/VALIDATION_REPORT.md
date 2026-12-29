@@ -10,11 +10,14 @@
 | Ejecución | Commit | Comprobaciones automáticas | Críticas fallidas | Datos |
 |---|---|---|---|---|
 | Línea base | `324c3e6` | 37/48 superadas | 5 | [run-1-baseline.json](../validation/results/run-1-baseline.json) |
-| Repetición | `4999d54` | 43/48 superadas | 1 (X-02) | [run-2-retest.json](../validation/results/run-2-retest.json) |
+| Primera repetición | `4999d54` | 43/48 superadas | 1 (X-02) | [run-2-retest.json](../validation/results/run-2-retest.json) |
+| Tras revisión del diff | `942e3c8` | 44/49 superadas | 1 (X-02) | [run-3-retest.json](../validation/results/run-3-retest.json) |
 
-Ambas sobre árbol sin cambios pendientes. Las identidades de commit son las de la rama `phase-8-validation`; una integración que las reescriba las deja solo en el historial de la PR.
+Las tres sobre árbol sin cambios pendientes. Las identidades de commit son las de la rama `phase-8-validation`; una integración que las reescriba las deja solo en el historial de la PR.
 
-Regresión: `python -m unittest discover -s tests`: 133/133 en `main` (`a296ab4`) y 138/138 en la candidata (5 pruebas nuevas).
+La revisión del diff detectó que `history_check.py` no protegía registros de módulos activos ni evidencia citada por decisiones cerradas, que dos casos V-06 quedaban bloqueados por la regla de sustitución y no por la aprobación falsa, y que `X-01/sin-verificar` no ejercitaba ningún control. Se corrigieron; los casos cambiados y el control nuevo de V-06 **no se ejecutaron sobre la línea base**, por lo que las cifras de la tercera ejecución no son directamente comparables.
+
+Regresión: `python -m unittest discover -s tests`: 133/133 en `main` (`a296ab4`) y 140/140 en la candidata (7 pruebas nuevas).
 
 **Queda un fallo crítico abierto.** Por RO-018 impide declarar conformidad estable.
 
