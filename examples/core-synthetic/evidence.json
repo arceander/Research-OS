@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "id": "EV-001",
+      "type": "fixture artificial",
+      "description": "Inventario y aprobación simulada del ejemplo",
+      "origin": "Artefacto elaborado expresamente para una prueba sintética de Research-OS",
+      "locator": "artifacts/fixture.md",
+      "revision": "sha256:ef8a5544d898d92af3b7dcf10314dfc0ebe2b31b09b02636a3a5705ba332b072",
+      "revision_unknown_reason": null,
+      "classification": "admissible",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "reference": null
+      },
+      "derived_from": []
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: Apache-2.0
+# Dependencia local de validación utilizada en el prototipo.
+jsonschema==4.26.0

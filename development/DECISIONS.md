@@ -31,7 +31,7 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 |---|---|---|
 | P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
 | P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
-| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas, esquemas y representación concreta pendientes (Fase 3). |
+| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas y esquema del perfil Core sintético propuestos (P-009); contratos físicos de módulos pendientes (Fase 5). |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
 | P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
 | P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
@@ -59,6 +59,16 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 P-008 concreta la arquitectura D-016 y los candidatos F1-R01–F1-R14, sin cambiar las decisiones fundacionales. Alternativas: definir rutas y esquemas ahora (prematuro antes de validar contratos) o posponer criterios de conformidad (complicaría trazabilidad). La propuesta conserva el Core mínimo, exige versiones fijadas y deja los esquemas físicos para fase 3; no acredita ninguna implementación.
 
 **D-018 (resuelve P-008):** el mantenedor aprobó la especificación y autorizó proseguir el 2026-12-29. Evidencia: confirmación expresa e integración del [PR #2](https://github.com/arceander/Research-OS/pull/2). Se fija la versión de especificación aprobada 0.1.0; no es una release funcional. La materialización física y las pruebas se desarrollan en fases posteriores.
+
+## Propuesta de Core (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-009 | Materializar C-01–C-06 con entrada Markdown, manifiesto JSON con índice/gobernanza y tres registros JSON separados (estado, decisiones, evidencias); esquema JSON Schema y utilidades locales de solo lectura y validación, caso sintético sin módulos ni acceso real. | Implementada como prototipo 0.1.0-draft.1; 26 pruebas locales superadas; resuelta por D-019. |
+
+P-009 compara Markdown puro, JSON puro e híbrido; recomienda el híbrido por legibilidad y validación. Véanse [Core](../core/README.md) y [evidencia local](CORE_TEST_REPORT.md). La estructura física no es todavía una plantilla para proyectos reales ni una prueba de seguridad. Antes de fase 6 deben comprobarse generalización de perfiles, permisos efectivos, concurrencia, tratamiento de datos y compatibilidad de módulos. No altera D-018 ni exige Python para la consulta humana.
+
+**D-019 (resuelve P-009; 2026-12-29):** el mantenedor confirmó explícitamente la validación del Core y la autorización para continuar la fase 4. Se aprueba el perfil híbrido y alcance del prototipo 0.1.0-draft.1, sin renombrar la revisión ensayada ni afirmar conformidad. Evidencia: confirmación del mantenedor e integración del [PR #3](https://github.com/arceander/Research-OS/pull/3). Se mantienen las limitaciones del informe y las pruebas efectivas pendientes; no es plantilla de uso real ni release.
 
 ## Procedimiento de evolución
 

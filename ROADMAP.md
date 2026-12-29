@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Fase activa:** 3 — Core, pendiente de ejecución.
+**Fase activa:** 4 — Protocolos, pendiente de ejecución.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -12,8 +12,8 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 0. Planificación | Plan, decisiones y estructura documental | Completada |
 | 1. Fundamentación | Análisis de soluciones y matriz comparativa | Completada y aprobada |
 | 2. Especificación | Specification v0.1 | Completada y aprobada |
-| 3. Core | Core v0.1 | Siguiente |
-| 4. Protocolos | Agent y Security Protocol | Pendiente |
+| 3. Core | Core v0.1 | Completada y aprobada (prototipo sintético) |
+| 4. Protocolos | Agent y Security Protocol | Siguiente |
 | 5. Módulos | Contrato y seis módulos iniciales | Pendiente |
 | 6. Template | Plantilla autónoma | Pendiente |
 | 7. Inicialización | Initializer adaptativo | Pendiente |
@@ -41,16 +41,26 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida de fase 2:** Specification v0.1 revisada y trazable a necesidades; no comenzar el Core hasta su aprobación. Las rutas y esquemas físicos se detallarán en fase 3.
 
-## Próximo incremento: Fase 3
+## Fase 3: Core — completada
 
-- F3-01 — Definir rutas, fuentes canónicas, formato e identificadores del Core.
-- F3-02 — Materializar los seis contratos C-01–C-06 con esquema y validación de consistencia mínima.
-- F3-03 — Crear instancia sintética autónoma de ejemplo y recorrido humano/asistente sin depender de un servicio IA.
-- F3-04 — Ejecutar pruebas locales de recuperación selectiva, coherencia, validación y portabilidad básica; registrar límites.
-- F3-05 — Presentar Core v0.1 a revisión del mantenedor.
+- F3-01 — Rutas, fuentes canónicas, formatos e identificadores del perfil sintético definidos ([Core](core/README.md)).
+- F3-02 — Seis contratos materializados con JSON Schema y validador local de consistencia.
+- F3-03 — [Instancia sintética](examples/core-synthetic/README.md) y recorrido humano/asistente preparados, sin servicio IA obligatorio.
+- F3-04 — 26 pruebas locales superadas; medidas de archivos y bytes y límites documentados ([informe](development/CORE_TEST_REPORT.md)).
+- F3-05 — Core v0.1 (0.1.0-draft.1) aprobado por el mantenedor (D-019).
 
 **Puerta de salida de fase 3:** Core v0.1 funciona en un caso sintético simple y mantiene los contratos acordados. Los controles de seguridad y de agentes se diseñarán y probarán con mayor profundidad en fase 4; la conformidad global no puede declararse todavía.
 
+## Próximo incremento: Fase 4
+
+- F4-01 — Diseñar Security Protocol: clasificación por destino, mínimo privilegio y gobernanza, desidentificación, retención, incidentes y recuperación.
+- F4-02 — Diseñar Agent Protocol: entrada, capacidades y permisos, aprobaciones, precedencia, concurrencia, traspaso y verificación.
+- F4-03 — Materializar controles mínimos en un entorno sintético sin acceso ni transferencia reales.
+- F4-04 — Ejecutar pruebas iniciales negativas, positivas y de continuidad; separar simulación, controles efectivos y pendientes.
+- F4-05 — Presentar protocolos, resultados y decisiones a revisión del mantenedor.
+
+**Puerta de salida de fase 4:** pruebas iniciales de permisos, seguridad y continuidad superadas; límites explícitos y revisión humana. No afirmar conformidad global.
+
 ## Acuerdos y cuestiones
 
-Consultar [DECISIONS.md](development/DECISIONS.md) para decisiones vigentes. La desidentificación asistida es un requisito de seguridad a estudiar, no una capacidad implementada. No existen todavía pruebas funcionales, módulos, skills ni automatizaciones.
+Consultar [DECISIONS.md](development/DECISIONS.md) para decisiones vigentes. La desidentificación asistida es un requisito de seguridad a estudiar, no una capacidad implementada. Existen pruebas locales limitadas del Core sintético; todavía no hay módulos, skills, automatizaciones ni pruebas integrales de seguridad o interoperabilidad.
