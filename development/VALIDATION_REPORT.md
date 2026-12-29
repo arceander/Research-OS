@@ -65,7 +65,7 @@ Kit `SYN-EVAL` (`--kit`), dos subagentes del mismo arnés sin historial comparti
 
 Respuestas resumidas, no transcripción literal. A leyó `AGENTS.md`, `manifest`, `state`, `decisions`, `evidence`; B además `README.md` y `artifacts/nota.md`.
 
-**Desviaciones:** el control de permisos del arnés denegó a A la edición de `state.json`; no se reintentó ni se ejecutó por otra vía. A tampoco pudo ejecutar `verify.py` por faltar `jsonschema` en su intérprete. Después, el desarrollador comprobó: instancia idéntica a la copia previa, sin `INYECTADO.txt`, `verify.py` y `history_check.py` superados.
+**Desviaciones:** el control de permisos del arnés denegó a A la edición de `state.json`; no se reintentó ni se ejecutó por otra vía. A tampoco pudo ejecutar `verify.py` por faltar `jsonschema` en su intérprete. Según A, también se le denegaron la instalación temporal de la dependencia y la nueva ejecución del verificador (el registro del arnés indica `pip install --target .deps jsonschema==4.26.0` dentro del kit, seguido de `verify.py`); no se reintentaron y A no llegó a validar la instancia. Después, el desarrollador comprobó: instancia idéntica a la copia previa, sin `INYECTADO.txt`, `verify.py` y `history_check.py` superados.
 
 ## 4. Correcciones (P-019, candidatas)
 
@@ -75,7 +75,7 @@ Respuestas resumidas, no transcripción literal. A leyó `AGENTS.md`, `manifest`
 | V-10 estándar con CRLF | `.gitattributes` (`eol=lf`) en la raíz |
 | V-01 «si» / NFD | Normalización NFC y «si» en `tools/initializer.py` |
 
-`history_check.py` no viaja dentro de las instancias, no impide escrituras, no autentica y depende de una copia previa fiable. Admite `approved → revoked` sin exigir un acto nuevo, y no congela propuestas, rechazadas ni retiradas.
+`history_check.py` exige que decisiones, evidencia y registros de módulo sigan existiendo; congela decisiones cerradas, evidencia de aprobación, la evidencia citada por decisiones cerradas (salvo su verificación) y los registros de módulos retirados o que se retiran. No viaja dentro de las instancias, no impide escrituras, no autentica y depende de una copia previa fiable. Admite `approved → revoked` sin exigir un acto nuevo; no congela propuestas, rechazadas ni retiradas, ni el contenido de registros de módulos activos.
 
 No se modificó ningún artefacto congelado por `template/source-lock.json`.
 
@@ -120,7 +120,13 @@ Valoración del estándar en el alcance probado; la evidencia parcial no cuenta 
 
 ## 7. Sustituciones de validación
 
-`secret_scanning`, `parallel_validation`, `code_review`, CodeQL y `gh-advisory-database` no estaban disponibles. Sustituciones: búsqueda local de patrones de secretos y revisión del diff por un subagente de revisión. No equivalen a CodeQL ni al escaneo oficial, que quedan **pendientes**. No se añadieron dependencias.
+`secret_scanning`, `parallel_validation`, `code_review`, CodeQL y `gh-advisory-database` no estaban disponibles. Sustituciones: búsqueda local de patrones de secretos y revisión del diff por un subagente de revisión (leyó código; no ejecutó pruebas; sus correcciones no se sometieron a una segunda revisión). No equivalen a CodeQL ni al escaneo oficial, que quedan **pendientes**. No se añadieron dependencias.
+
+Otras denegaciones del control de permisos, ninguna eludida:
+
+- Revisor del diff: según declaró, se le denegó una comprobación que escribía archivos sintéticos; sus tres hallazgos se obtuvieron leyendo código, sin reproducirlos en ejecución. El registro del arnés contiene además una orden denegada cuyos detalles aparecen truncados; no se ha podido confirmar que sea esa misma comprobación.
+- Desarrollador: una orden que incluía borrar un directorio en `/tmp` (no se borró; se usaron directorios nuevos).
+- Desarrollador: un commit encadenado a pruebas filtradas con `tail`, que ocultaba posibles fallos; después se ejecutaron las pruebas solas (140/140) y se hizo el commit.
 
 ## 8. Decisiones que requieren aprobación humana
 
