@@ -124,3 +124,22 @@ P-014 compara un fork o dependencia de main, un paquete autocontenido y un servi
 **D-025 (resuelve P-015; 2026-12-29):** el mantenedor aprueba la creación explícita de instancias sintéticas nuevas, módulos seleccionados y compatibles, registros científicos y permisos declarados vacíos, aprobación ficticia, verificación y guía de exportación. No autoriza uso real, creación remota ni la entrevista adaptativa.
 
 Evidencia de D-024/D-025: confirmación expresa del mantenedor de aprobación y pausa antes de la siguiente fase e instrucción de integración del [PR #6](https://github.com/arceander/Research-OS/pull/6). [Informe de pruebas](TEMPLATE_TEST_REPORT.md), 114/114 pruebas superadas en la revisión probada. Fase 6 cerrada en alcance sintético; fase 7 no iniciada hasta nueva instrucción. No se publica release.
+
+
+## Fase 7 — decisiones aprobadas (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-016 | Aprobar [Initializer](../initializer/README.md) 0.1.0-draft.1 como protocolo conversacional portable y configuración declarativa; recomendación no equivale a selección, confirmación de dependencias, Core solo permitido. | Resuelta por D-026. |
+| P-017 | Aprobar ejecución sintética local mediante Template existente: puerta de clasificación, capacidades como intención, permisos vacíos, borrador revisable y confirmación exacta vinculada a configuración/ruta, sin transferencia ni operaciones remotas. | Resuelta por D-027. |
+
+Alternativas: formulario fijo (menor adaptación), skill con escritura directa de un proveedor (acoplamiento y riesgo), o diálogo portable más generación determinista (recomendado; revisión adicional a cambio de separación de responsabilidades). No introduce un proveedor, servicio de distribución ni cambios en el Core/Template aprobado. La configuración de revisión se conserva fuera de la instancia como snapshot; el manifiesto mantiene las autoridades locales. La confirmación de laboratorio no es autenticación, firma ni autorización real; futuros adaptadores de IA no deben confirmar en nombre del usuario. La clasificación de datos reales requiere los protocolos y pruebas pendientes.
+
+Evidencia: [informe](INITIALIZER_TEST_REPORT.md), 19 nuevas + 114 regresiones; 133/133 superadas. Diálogo guiado y dos instancias locales verificadas. No se evaluó lenguaje libre con usuarios/modelos, controles reales de permisos ni conformidad. Revisión humana aprobada expresamente por el mantenedor; no iniciar fase 8 sin instrucción expresa.
+
+
+**D-026 (resuelve P-016; 2026-12-29):** el mantenedor aprueba el contrato conversacional portable y la configuración declarativa de Initializer 0.1.0-draft.1, con recomendación separada de selección explícita, dependencias confirmadas y Core solo posible. Se conserva la revisión ensayada.
+
+**D-027 (resuelve P-017; 2026-12-29):** el mantenedor aprueba la generación local sintética mediante Template existente, con puerta de clasificación, confirmación vinculada a configuración y destino, permisos vacíos y capacidades como intención. No autoriza datos reales, operaciones remotas, cambios de permisos ni release.
+
+Evidencia de D-026/D-027: aprobación expresa del mantenedor ("valido, y no inicies la fase 8 hasta que te lo pida") y [PR #7](https://github.com/arceander/Research-OS/pull/7). Se cierra la fase 7 dentro del alcance sintético probado (133/133 pruebas registradas); la fase 8 permanece sin iniciar hasta nueva autorización expresa. Se mantienen los límites del informe y no se afirma conformidad global.
