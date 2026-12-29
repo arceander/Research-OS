@@ -32,6 +32,7 @@ def compare(before, after):
     approval_evidence = {approval["record_ref"]}
 
     old_decisions, new_decisions = records(old, "decisions"), records(new, "decisions")
+    closed_evidence = set()
     for ident, previous in old_decisions.items():
         current = new_decisions.get(ident)
         if current is None:
@@ -39,25 +40,34 @@ def compare(before, after):
         if previous["status"] not in CLOSED:
             continue
         approval_evidence.add(previous["approval"]["record_ref"])
+        closed_evidence.update(previous["evidence_refs"])
         closing = previous["status"] == "approved" and current["status"] in CLOSED
         if current != (dict(previous, status=current["status"]) if closing else previous):
             raise CoreError("closed decision rewritten: " + ident)
 
     old_evidence, new_evidence = records(old, "evidence"), records(new, "evidence")
     for ident, previous in old_evidence.items():
-        if ident not in new_evidence:
+        current = new_evidence.get(ident)
+        if current is None:
             raise CoreError("evidence record removed: " + ident)
-        if ident in approval_evidence and new_evidence[ident] != previous:
+        if ident in approval_evidence and current != previous:
             raise CoreError("approval evidence rewritten: " + ident)
+        # Verification may still progress; what the decision relied on may not.
+        if ident in closed_evidence and dict(current, verification=None) != dict(previous, verification=None):
+            raise CoreError("decision evidence rewritten: " + ident)
 
     new_modules = indexed(new_manifest["modules"], "module")
     for module in old_manifest["modules"]:
-        if module["id"] not in new_modules:
+        current = new_modules.get(module["id"])
+        if current is None:
             raise CoreError("module history removed")
-        if module["status"] == "retired":
-            path = f"modules/{module['id']}/records.json"
+        path = f"modules/{module['id']}/records.json"
+        if "retired" in (module["status"], current["status"]):
             if old.text(path) != new.text(path):
                 raise CoreError("retired module records changed: " + module["id"])
+        elif not set(indexed(old.json(path)["records"], "module")) <= set(
+                indexed(new.json(path)["records"], "module")):
+            raise CoreError("module record removed: " + module["id"])
     return {"result": "pass", "scope": "history preservation between two synthetic snapshots only",
             "decisions": len(old_decisions), "evidence": len(old_evidence)}
 

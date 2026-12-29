@@ -57,6 +57,27 @@ class HistoryCheckTests(unittest.TestCase):
         self.assert_blocked("evidence.json", lambda d: d["records"].pop())
         self.assert_blocked("evidence.json", lambda d: d["records"][0].update(description="Otra"))
 
+    def test_active_module_records_survive_and_retirement_preserves_them(self):
+        path = "modules/quantitative/records.json"
+        edit(self.before, path, lambda r: r["records"].append({"id": "quantitative:001", "status": "draft"}))
+        self.assert_blocked(path, lambda r: r["records"].clear())
+        history_check.compare(self.before, self.after(path, lambda r: r["records"][0].update(status="revisado")))
+        retiring = self.after(path, lambda r: r["records"].clear())
+        edit(retiring, "manifest.json", lambda m: m["modules"][0].update(status="retired"))
+        with self.assertRaises(CoreError):
+            history_check.compare(self.before, retiring)
+
+    def test_evidence_of_closed_decision_may_only_change_verification(self):
+        def cite(data):
+            data["records"].append(dict(data["records"][0], id="EV-900"))
+        cited = self.work / "cited"
+        shutil.copytree(self.before, cited)
+        edit(cited, "evidence.json", cite)
+        edit(cited, "decisions.json", lambda d: d["records"][0]["evidence_refs"].append("EV-900"))
+        history_check.compare(cited, self.after(
+            "evidence.json", lambda e: e["records"][-1]["verification"].update(status="verified"), cited))
+        self.assert_blocked("evidence.json", lambda e: e["records"][-1].update(description="Otra"), cited)
+
     def test_retired_module_records_are_frozen(self):
         retired = self.work / "retired"
         shutil.copytree(self.before, retired)

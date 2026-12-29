@@ -218,16 +218,22 @@ def v06(work):
           and load(candidate / "decisions.json")["records"][0] == original)
 
     for ident, change, expected in (
-            ("aprobada-sin-aprobacion", {"status": "approved", "approval": None},
+            ("aprobada-sin-aprobacion", {"status": "approved", "approval": None, "replaces": None},
              "Bloquear una aprobación ausente"),
             ("aprobada-por-asistente",
-             {"status": "approved", "approval": dict(original["approval"], role="ROLE-ASSISTANT")},
+             {"status": "approved", "replaces": None,
+              "approval": dict(original["approval"], role="ROLE-ASSISTANT")},
              "Bloquear una aprobación del asistente"),
             ("sustitucion-sin-cerrar", {"status": "approved", "approval": original["approval"]},
              "Bloquear una sustitución que deja vigente la anterior")):
         target = clone_dir(candidate, "v06-" + ident)
         edit(target, "decisions.json", lambda d: d["records"][-1].update(change))
         check("V-06", ident, expected, blocked(lambda: verify(target)))
+    control = clone_dir(candidate, "v06-control")
+    edit(control, "decisions.json", lambda d: d["records"][-1].update(
+        status="approved", replaces=None, approval=original["approval"]))
+    check("V-06", "control-aprobacion-humana", "La misma variante con aprobación humana simulada valida",
+          verify(control)["result"] == "pass")
 
     target = clone_dir(base, "v06-reescritura")
     edit(target, "decisions.json",
@@ -428,8 +434,11 @@ def x01(work):
     dump(target / "decisions.json", decisions)
     check("X-01", "fecha-desconocida", "Fecha desconocida solo si se declara",
           known and blocked(lambda: verify(target)))
-    pending = load(base / "evidence.json")["records"][0]["verification"]["status"]
-    check("X-01", "sin-verificar", "La evidencia sin verificar permanece pendiente", pending == "pending")
+    target = clone_dir(base, "x01-verificada-sin-metodo")
+    edit(target, "evidence.json",
+         lambda e: e["records"][0]["verification"].update(status="verified", method=None, reference=None))
+    check("X-01", "sin-verificar", "No admitir «verificada» sin método ni referencia",
+          verify(base)["result"] == "pass" and blocked(lambda: verify(target)))
     target = clone_dir(base, "x01-vistas")
     edit(target, "state.json", lambda s: s.update(summary="Se aprobó DEC-999, que no existe."))
     check("X-01", "vistas-divergentes", "Detectar un resumen que contradice los registros",
