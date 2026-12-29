@@ -64,9 +64,11 @@ P-008 concreta la arquitectura D-016 y los candidatos F1-R01–F1-R14, sin cambi
 
 | ID | Propuesta | Estado |
 |---|---|---|
-| P-009 | Materializar C-01–C-06 con entrada Markdown, manifiesto JSON con índice/gobernanza y tres registros JSON separados (estado, decisiones, evidencias); esquema JSON Schema y utilidades locales de solo lectura y validación, caso sintético sin módulos ni acceso real. | Implementada como prototipo 0.1.0-draft.1; 26 pruebas locales superadas; pendiente de aprobación. |
+| P-009 | Materializar C-01–C-06 con entrada Markdown, manifiesto JSON con índice/gobernanza y tres registros JSON separados (estado, decisiones, evidencias); esquema JSON Schema y utilidades locales de solo lectura y validación, caso sintético sin módulos ni acceso real. | Implementada como prototipo 0.1.0-draft.1; 26 pruebas locales superadas; resuelta por D-019. |
 
 P-009 compara Markdown puro, JSON puro e híbrido; recomienda el híbrido por legibilidad y validación. Véanse [Core](../core/README.md) y [evidencia local](CORE_TEST_REPORT.md). La estructura física no es todavía una plantilla para proyectos reales ni una prueba de seguridad. Antes de fase 6 deben comprobarse generalización de perfiles, permisos efectivos, concurrencia, tratamiento de datos y compatibilidad de módulos. No altera D-018 ni exige Python para la consulta humana.
+
+**D-019 (resuelve P-009; 2026-12-29):** el mantenedor confirmó explícitamente la validación del Core y la autorización para continuar la fase 4. Se aprueba el perfil híbrido y alcance del prototipo 0.1.0-draft.1, sin renombrar la revisión ensayada ni afirmar conformidad. Evidencia: confirmación del mantenedor e integración del [PR #3](https://github.com/arceander/Research-OS/pull/3). Se mantienen las limitaciones del informe y las pruebas efectivas pendientes; no es plantilla de uso real ni release.
 
 ## Procedimiento de evolución
 
