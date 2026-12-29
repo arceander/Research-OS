@@ -2,6 +2,12 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Initializer v0.1 (candidato en revisión)
+
+- Entrevista adaptativa portable, recomendaciones separadas de selección explícita, configuración declarativa local revisable y confirmación exacta vinculada a contenido y destino; delegación al empaquetador aprobado.
+- Perfil sintético, sin permisos concedidos, sin datos reales ni operaciones remotas; dos recorridos y 133/133 pruebas (19 nuevas + 114 regresiones), [informe](development/INITIALIZER_TEST_REPORT.md).
+- P-016/P-017 pendientes de aprobación; fase 8 no iniciada. No se ha probado comprensión libre, usuarios ni interoperabilidad entre asistentes.
+
 ## 2026-12-29 — Template v0.1 aprobada
 
 - P-014/P-015 aprobadas por el mantenedor (D-024/D-025); fase 6 cerrada en alcance sintético, con 114/114 pruebas registradas. Se conserva la revisión ensayada 0.1.0-draft.1 y los límites del informe.

@@ -124,3 +124,15 @@ P-014 compara un fork o dependencia de main, un paquete autocontenido y un servi
 **D-025 (resuelve P-015; 2026-12-29):** el mantenedor aprueba la creación explícita de instancias sintéticas nuevas, módulos seleccionados y compatibles, registros científicos y permisos declarados vacíos, aprobación ficticia, verificación y guía de exportación. No autoriza uso real, creación remota ni la entrevista adaptativa.
 
 Evidencia de D-024/D-025: confirmación expresa del mantenedor de aprobación y pausa antes de la siguiente fase e instrucción de integración del [PR #6](https://github.com/arceander/Research-OS/pull/6). [Informe de pruebas](TEMPLATE_TEST_REPORT.md), 114/114 pruebas superadas en la revisión probada. Fase 6 cerrada en alcance sintético; fase 7 no iniciada hasta nueva instrucción. No se publica release.
+
+
+## Fase 7 — propuestas (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-016 | Aprobar [Initializer](../initializer/README.md) 0.1.0-draft.1 como protocolo conversacional portable y configuración declarativa; recomendación no equivale a selección, confirmación de dependencias, Core solo permitido. | Candidato pendiente de aprobación. |
+| P-017 | Aprobar ejecución sintética local mediante Template existente: puerta de clasificación, capacidades como intención, permisos vacíos, borrador revisable y confirmación exacta vinculada a configuración/ruta, sin transferencia ni operaciones remotas. | Candidato pendiente de aprobación. |
+
+Alternativas: formulario fijo (menor adaptación), skill con escritura directa de un proveedor (acoplamiento y riesgo), o diálogo portable más generación determinista (recomendado; revisión adicional a cambio de separación de responsabilidades). No introduce un proveedor, servicio de distribución ni cambios en el Core/Template aprobado. La configuración de revisión se conserva fuera de la instancia como snapshot; el manifiesto mantiene las autoridades locales. La confirmación de laboratorio no es autenticación, firma ni autorización real; futuros adaptadores de IA no deben confirmar en nombre del usuario. La clasificación de datos reales requiere los protocolos y pruebas pendientes.
+
+Evidencia: [informe](INITIALIZER_TEST_REPORT.md), 19 nuevas + 114 regresiones; 133/133 superadas. Diálogo guiado y dos instancias locales verificadas. No se evaluó lenguaje libre con usuarios/modelos, controles reales de permisos ni conformidad. Revisión e integración humana pendientes; no iniciar fase 8 sin instrucción expresa.
