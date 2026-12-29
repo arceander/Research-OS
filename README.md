@@ -1,1 +1,37 @@
 # Research-OS
+
+Estándar universal, modular e interoperable para la gestión del conocimiento, la colaboración científica y la investigación asistida por IA.
+
+Research-OS busca proporcionar memoria persistente y versionada, independiente de conversaciones y asistentes concretos. Su primera implementación de referencia se desarrollará sobre GitHub para investigadores individuales y pequeños equipos científicos, con posibilidades de adaptación a otras disciplinas, metodologías e infraestructuras.
+
+## Estado
+
+**En desarrollo — fase de fundamentación pendiente de inicio.** Existe una base documental aprobada (Master Plan v0.1). Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
+
+## Arquitectura
+
+- **Research-OS Core:** componentes mínimos comunes.
+- **Research-OS Modules:** extensiones opcionales y combinables.
+- **Research-OS Custom:** adaptaciones específicas compatibles con el estándar.
+
+Este repositorio contiene el desarrollo del estándar y herramientas relacionadas, no investigaciones reales. Cada investigación tendrá un repositorio o entorno independiente, con una versión del estándar fijada y permisos propios. No hay un catálogo central de usuarios o investigaciones.
+
+La implementación inicial empleará formatos abiertos, recuperación selectiva del contexto, supervisión humana y mínima carga administrativa. El estándar será independiente de un proveedor concreto de IA.
+
+## Documentación de entrada
+
+| Documento | Función |
+|---|---|
+| [Master Plan v0.1](development/MASTER_PLAN.md) | Línea base aprobada: propósito, principios, arquitectura, alcance, requisitos, entregables, fases y criterios de validación. |
+| [Decisiones](development/DECISIONS.md) | Registro autorizado de decisiones de diseño y cuestiones pendientes. |
+| [Hoja de ruta](ROADMAP.md) | Estado actual, hitos y próximo trabajo. |
+| [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
+| [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
+
+## Colaboración y seguridad
+
+Utilizar información sintética en ejemplos y pruebas. No incorporar datos personales, pseudonimizados, sensibles, secretos ni referencias a investigaciones privadas. No confundir acceso público con autorización de tratamiento de datos ni con concesión de licencia.
+
+**Licencia:** selección pendiente. No se ha adoptado aún una licencia de distribución abierta concreta.
+
+El idioma de desarrollo inicial es el español; está prevista una traducción al inglés tras las primeras pruebas funcionales.
