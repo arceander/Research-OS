@@ -1,8 +1,8 @@
 # Research-OS Specification v0.1
 
-**Identificador del borrador:** 0.1.0-draft.1  
+**Versión de especificación aprobada:** 0.1.0 (Specification v0.1)  
 **Fecha:** 2026-12-29  
-**Estado:** propuesta normativa para revisión del mantenedor (fase 2). No es una release del estándar ni acredita conformidad.  
+**Estado:** especificación aprobada por el mantenedor el 2026-12-29 (D-018, cierre de fase 2). No es una release funcional del estándar ni acredita conformidad.  
 **Licencia:** [CC BY 4.0](../LICENSE).  
 **Base autorizada:** [Master Plan v0.1](../development/MASTER_PLAN.md), [decisiones vigentes](../development/DECISIONS.md) y [fundamentación](../development/FOUNDATION.md). D-015, D-016 y D-017 fueron aprobadas al cerrar la fase 1.
 
@@ -10,7 +10,7 @@
 
 Research-OS establece un contrato común para gestionar contexto, conocimiento, decisiones, evidencias referenciadas, colaboración científica, versiones y asistencia de IA. La unidad de autonomía es una **instancia de investigación**. El estándar no certifica la calidad metodológica de una investigación, el cumplimiento legal o ético, ni la veracidad automática de sus registros. No exige una metodología científica, aplicación, modelo de IA, proveedor, base de datos o gestor bibliográfico.
 
-En este borrador se proponen tres niveles de obligación, inspirados en la convención [BCP 14 (RFC 2119 y RFC 8174)](https://www.rfc-editor.org/info/bcp14): **DEBE / NO DEBE** (obligatorio/prohibido), **DEBERÍA / NO DEBERÍA** (recomendación cuya excepción se justifica) y **PUEDE** (opcional). Solo su uso en mayúsculas dentro de los requisitos y reglas normativas tiene ese significado. Un candidato obligatorio no es un resultado demostrado. Los identificadores de requisitos RO-xxx permanecen estables a través de revisiones; las retiradas o sustituciones se registran.
+Esta especificación define tres niveles de obligación, inspirados en la convención [BCP 14 (RFC 2119 y RFC 8174)](https://www.rfc-editor.org/info/bcp14): **DEBE / NO DEBE** (obligatorio/prohibido), **DEBERÍA / NO DEBERÍA** (recomendación cuya excepción se justifica) y **PUEDE** (opcional). Solo su uso en mayúsculas dentro de los requisitos y reglas normativas tiene ese significado. Un candidato obligatorio no es un resultado demostrado. Los identificadores de requisitos RO-xxx permanecen estables a través de revisiones; las retiradas o sustituciones se registran.
 
 ### Entidades
 
@@ -50,7 +50,7 @@ No se obliga a replicar un gestor bibliográfico, custodia institucional de dato
 
 ## 3. Requisitos numerados y trazabilidad
 
-El texto de esta sección contiene obligaciones propuestas; la columna de verificación describe la evidencia mínima futura, no un resultado observado. F1-Rxx remite a la fundamentación; V-xx al Master Plan §11. Las pruebas adicionales X-xx se describen en §8.
+El texto de esta sección contiene requisitos aprobados; la columna de verificación describe la evidencia mínima futura, no un resultado observado. F1-Rxx remite a la fundamentación; V-xx al Master Plan §11. Las pruebas adicionales X-xx se describen en §8.
 
 | ID | Nivel | Requisito | Origen | Evidencia futura |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@ Una dependencia DEBE resolverse antes de activar la extensión. Las dependencias
 
 ## 7. Versionado y compatibilidad
 
-Propuesta normativa inspirada en [Semantic Versioning 2.0.0](https://semver.org/), adaptada a un estándar documental. El número 0.1.0-draft.1 identifica este borrador, no una publicación estable. Specification v0.1 es la denominación de trabajo. Se proponen identificadores de versión **MAJOR.MINOR.PATCH**, con sufijos de prepublicación cuando proceda; no se exige compatibilidad SemVer de software a todo artefacto.
+Regla normativa inspirada en [Semantic Versioning 2.0.0](https://semver.org/), adaptada a un estándar documental. El número 0.1.0 identifica esta especificación aprobada, no una release funcional estable. El borrador previo fue 0.1.0-draft.1. Se emplean identificadores de versión **MAJOR.MINOR.PATCH**, con sufijos de prepublicación cuando proceda; no se exige compatibilidad SemVer de software a todo artefacto.
 
 | Cambio en estándar estable (>=1.0.0) | Versión propuesta |
 |---|---|
@@ -190,9 +190,9 @@ Los doce escenarios V-01–V-12 del Master Plan permanecen como línea base. Umb
 - Concretar ID/estado y esquema de manifiesto, índice y registros con ejemplos y errores previstos, y documentar el coste de mantenimiento.
 - Las políticas de acceso, desidentificación, incidentes, concurrencia, seguridad de conectores, backup y validaciones detalladas requieren fases 4 y 8; los requisitos precedentes no demuestran esas capacidades.
 - La especificación no exige adaptar herramientas que carezcan de acceso autorizado o capacidades observadas. No se ha comprobado aún interoperabilidad entre dos asistentes.
-- Los nombres y IDs C/RO/X, reglas de estados, versionado semántico adaptado y perfiles se proponen en esta fase y requieren validación del mantenedor. No se implementa todavía Core.
+- Los nombres y IDs C/RO/X, reglas de estados, versionado semántico adaptado y perfiles han sido aprobados por el mantenedor; las materializaciones físicas se revisarán en fases posteriores. No se implementa todavía Core.
 
-**Puerta de salida de fase 2:** revisión documental, trazabilidad F1-R01–F1-R14 y V-01–V-12, coherencia con D-001–D-017 y validación humana de los contratos y requisitos propuestos. Después, fase 3: Core v0.1 con un caso sintético simple. No publicar una release estable ni proclamar conformidad.
+**Puerta de salida de fase 2:** revisión documental, trazabilidad F1-R01–F1-R14 y V-01–V-12, coherencia con D-001–D-017 y validación humana de los contratos y requisitos (cumplida el 2026-12-29; D-018). Después, fase 3: Core v0.1 con un caso sintético simple. No publicar una release estable ni proclamar conformidad.
 
 ### Referencias técnicas
 
