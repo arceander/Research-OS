@@ -24,4 +24,4 @@ En el caso `demo` con los seis módulos, `validate` leyó 19 rutas únicas (31 3
 - El Core original sigue exigiendo módulos vacíos: se propone un perfil de extensión explícito, no una mutación silenciosa de instancias. Su validación reutiliza el helper del Core sobre la porción base y valida separadamente las nuevas entradas. El empaquetado autónomo de la plantilla se reserva para fase 6.
 - Fases 6–10: comprobación de plantilla, inicialización no técnica, traspaso entre asistentes, infraestructura real, permisos, seguridad, exportación, usabilidad y evaluación DSR. Ninguna prueba aquí satisface por sí sola la conformidad global.
 
-**Puerta de salida propuesta:** módulos activables y combinables en el laboratorio; evidencia reproducible y límites explicitados. Pendiente aprobación humana de P-012/P-013; no iniciar fase 6 hasta dicha aprobación.
+**Puerta de salida cumplida en alcance sintético:** módulos activables y combinables en el laboratorio; evidencia reproducible y límites explicitados. P-012/P-013 aprobadas por el mantenedor (D-022/D-023). Fase 6 no iniciada por indicación expresa. La aprobación no modifica el conjunto de pruebas ni acredita uso real.
