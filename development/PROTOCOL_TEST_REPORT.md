@@ -1,6 +1,6 @@
 # Research-OS — Evidencias de la fase 4
 
-**Fecha:** 2026-12-29 · **Specification:** 0.1.0 · **Core:** 0.1.0-draft.1 aprobado · **Protocolos candidatos:** 0.1.0-draft.1.  
+**Fecha:** 2026-12-29 · **Specification:** 0.1.0 · **Core:** 0.1.0-draft.1 aprobado · **Protocolos de desarrollo aprobados:** 0.1.0-draft.1 (D-020/D-021).  
 **Línea base:** Core integrado en main, commit e892a10a399bac5e9ac2a0b7e941f64e8ce7e61e (D-019).  
 **Entorno local:** Linux, Python 3.12.16, jsonschema 4.26.0, Git 2.56.1. No redes, permisos o conectores reales en la suite nueva. Identidades, solicitudes y datos son exclusivamente ficticios.
 
@@ -41,4 +41,4 @@
 
 **Riesgos residuales:** el controlador de prueba tiene autoridad completa; no hay autenticación, firma, persistencia protegida, revocación en proveedor, cifrado o aislamiento del proceso. Un tercero con permiso real de escritura podría saltarse el simulador; los roles deben mediarse en infraestructura. Un escáner puede omitir identificadores, incluso si un humano los revisa; las etiquetas no garantizan anonimato. El prototipo usa un conjunto fijo de recursos sintéticos, no aplica automáticamente las políticas de un manifiesto ni valida cambios científicos de Core. La aprobación crítica se consume en memoria, no en transacción distribuida. Los estados de modelo, revisión humana y timeouts son simulados. No inspeccionar datos reales ni ejecutar como control efectivo.
 
-**Puerta de salida:** pruebas iniciales locales de permisos, seguridad y continuidad superadas dentro de su alcance sintético; quedan pendientes revisión del mantenedor P-010/P-011, pruebas de permisos reales y adaptación de conectores antes de uso real, matriz integral en fase 8. La fase no se considera aprobada ni se inicia fase 5 automáticamente. La validación no certifica RGPD, ética, anonimato ni integridad científica.
+**Puerta de salida:** pruebas iniciales locales de permisos, seguridad y continuidad superadas dentro de su alcance sintético; el mantenedor aprobó P-010/P-011 y cerró la fase 4 dentro de ese alcance. Quedan pendientes pruebas de permisos reales y adaptación de conectores antes de uso real, matriz integral en fase 8. La fase 5 no se inicia hasta nueva instrucción del mantenedor. La validación no certifica RGPD, ética, anonimato ni integridad científica.
