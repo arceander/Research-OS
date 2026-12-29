@@ -32,8 +32,8 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 | P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
 | P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
 | P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas y esquema del perfil Core sintético propuestos (P-009); contratos físicos de módulos pendientes (Fase 5). |
-| P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
-| P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
+| P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Flujo de P-010 aprobado (D-020); detección/preparación sintética local. Validación efectiva pendiente (fase 8 y antes de uso real). |
+| P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas iniciales de concurrencia Git local y permisos/continuidad simulados documentadas; pruebas remotas y entre IA pendientes (Fase 8). |
 | P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
 
 ## Resolución de fundamentación (2026-12-29)
@@ -69,6 +69,23 @@ P-008 concreta la arquitectura D-016 y los candidatos F1-R01–F1-R14, sin cambi
 P-009 compara Markdown puro, JSON puro e híbrido; recomienda el híbrido por legibilidad y validación. Véanse [Core](../core/README.md) y [evidencia local](CORE_TEST_REPORT.md). La estructura física no es todavía una plantilla para proyectos reales ni una prueba de seguridad. Antes de fase 6 deben comprobarse generalización de perfiles, permisos efectivos, concurrencia, tratamiento de datos y compatibilidad de módulos. No altera D-018 ni exige Python para la consulta humana.
 
 **D-019 (resuelve P-009; 2026-12-29):** el mantenedor confirmó explícitamente la validación del Core y la autorización para continuar la fase 4. Se aprueba el perfil híbrido y alcance del prototipo 0.1.0-draft.1, sin renombrar la revisión ensayada ni afirmar conformidad. Evidencia: confirmación del mantenedor e integración del [PR #3](https://github.com/arceander/Research-OS/pull/3). Se mantienen las limitaciones del informe y las pruebas efectivas pendientes; no es plantilla de uso real ni release.
+
+## Propuestas de protocolos (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-010 | Aprobar [Security Protocol v0.1](../protocols/SECURITY_PROTOCOL.md): clasificación por dato/destino, bloqueo por defecto e intersección de política y permiso efectivo, preparación de evidencias antes de transferencia, revisión humana apropiada, separación de almacenes, incidentes, retención y recuperación. | 0.1.0-draft.1 aprobada como protocolo por D-020. |
+| P-011 | Aprobar [Agent Protocol v0.1](../protocols/AGENT_PROTOCOL.md): capacidades no equivalen a permisos, recuperación selectiva, aprobaciones críticas vinculadas a actor/cambio/revisión/destino y consumo único, precondición atómica, traspaso por fuentes canónicas, control de contribuciones. | 0.1.0-draft.1 aprobada como protocolo por D-021. |
+
+**Alternativas y justificación:** diseño solo declarativo (poca complejidad, no controla un conector), puerta de mediación central obligatoria (mayor control pero dependencia/operación prematuras), o protocolos portables con laboratorio mínimo y comprobación de controles efectivos por infraestructura. Se recomienda la tercera: no duplicar políticas/credenciales, preferir permisos nativos y áreas separadas donde falte granularidad; si no hay precondición o control efectivo, abstenerse/operar en propuesta local. No convertir una simulación ni política en autorización real. Revisión humana proporcional al riesgo; evitar confirmaciones críticas redundantes para avance ordinario dentro de permiso. Se mantienen D-009–D-011 y D-019; no se modifican contratos de Specification ni Core. 
+
+**Evidencia:** [informe de fase 4](PROTOCOL_TEST_REPORT.md): 36 pruebas nuevas y 26 regresiones superadas. P-004/P-005 tienen evidencia inicial, no han sido resueltas completamente. Detección/preparación de marcadores ficticios, permisos y aprobación simulados, CAS Git local, restauración de Core en otro directorio. Pendientes: verificación de políticas reales, múltiples asistentes y datos/formatos, evaluación de falsos negativos, recuperación de almacenes externos; no conformidad ni autorización de uso real. El mantenedor ha aprobado ambos protocolos; solicita detener el desarrollo antes de fase 5 para retomarlo en una nueva conversación.
+
+**D-020 (resuelve P-010; 2026-12-29):** el mantenedor aprobó explícitamente Security Protocol v0.1, su enfoque de clasificación por destino, mínimo privilegio y separación de almacenes. Se conserva la revisión 0.1.0-draft.1 aprobada, sin afirmar conformidad ni autorización de uso real. P-004 continúa pendiente de validación efectiva.
+
+**D-021 (resuelve P-011; 2026-12-29):** el mantenedor aprobó explícitamente Agent Protocol v0.1, con autonomía delimitada, supervisión humana de acciones críticas, concurrencia y traspaso mediante fuentes canónicas. Se conserva la revisión 0.1.0-draft.1 aprobada, sin certificar interoperabilidad o permisos efectivos. P-005 continúa pendiente de pruebas remotas y entre asistentes.
+
+Evidencia de D-020/D-021: confirmación expresa del mantenedor de aprobación y pausa antes de la siguiente fase e integración del [PR #4](https://github.com/arceander/Research-OS/pull/4). Se cierra fase 4 en el alcance sintético demostrado; 62/62 pruebas registradas. Fase 5 queda como próximo incremento, **no iniciada** hasta nueva instrucción. No se declara una release funcional.
 
 ## Procedimiento de evolución
 

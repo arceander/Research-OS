@@ -6,7 +6,7 @@ Research-OS busca proporcionar memoria persistente y versionada, independiente d
 
 ## Estado
 
-**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
+**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor; los protocolos de seguridad y agentes están aprobados por el mantenedor en el alcance sintético probado. La fase 5 está pendiente de inicio. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
 
 ## Arquitectura
 
@@ -28,6 +28,9 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 | [Fundamentación](development/FOUNDATION.md) | Revisión comparativa, base de requisitos y propuestas de evaluación aprobadas en cuanto a alcance y metodología. |
 | [Specification v0.1](specification/SPECIFICATION.md) | Requisitos, contratos lógicos y conformidad aprobados (0.1.0). |
 | [Core v0.1](core/README.md) | Prototipo documental, esquema, caso sintético y pruebas locales; aprobado como prototipo. |
+| [Security Protocol v0.1](protocols/SECURITY_PROTOCOL.md) | Política de clasificación/admisión, acceso, desidentificación, incidentes y recuperación; aprobado (D-020). |
+| [Agent Protocol v0.1](protocols/AGENT_PROTOCOL.md) | Autorizaciones, recuperación selectiva, concurrencia, contribución y traspaso; aprobado (D-021). |
+| [Pruebas de protocolos](development/PROTOCOL_TEST_REPORT.md) | Evidencia local y límites; no son permisos efectivos de GitHub ni evaluación de IA. |
 | [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
 | [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
 

@@ -2,6 +2,17 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Protocolos v0.1 aprobados
+
+- P-010 y P-011 aprobadas (D-020/D-021); fase 4 cerrada dentro del alcance sintético demostrado (62/62 pruebas registradas). Se conservan identificadores de desarrollo y limitaciones.
+- Fase 5 preparada como siguiente hito, detenida por indicación del mantenedor hasta nueva conversación. No se inicia trabajo de módulos, no se cambian permisos ni se publica release.
+
+## 2026-12-29 — Protocolos v0.1 (candidatos en revisión)
+
+- [Security Protocol](protocols/SECURITY_PROTOCOL.md) y [Agent Protocol](protocols/AGENT_PROTOCOL.md), 0.1.0-draft.1, trazados a Specification y decisiones aprobadas.
+- Simulador sintético acotado y 36 pruebas nuevas más 26 anteriores superadas; CAS Git local y restauración del Core. [Informe](development/PROTOCOL_TEST_REPORT.md) distingue permisos/revisión simulados y controles locales de las pruebas remotas/evaluación de IA pendientes.
+- P-010/P-011 en revisión. No cambios de permisos, visibilidad, automatizaciones, datos reales, release ni conformidad. Core físico no modificado.
+
 ## 2026-12-29 — Core v0.1 aprobado
 
 - P-009 aprobada (D-019); fase 3 cerrada, fase 4 abierta. El perfil sintético conserva su identificador de prototipo y sus límites; no constituye release.
