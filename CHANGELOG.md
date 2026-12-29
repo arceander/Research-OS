@@ -2,6 +2,12 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Core v0.1 (prototipo sintético en revisión)
+
+- Materialización de los seis contratos mediante Markdown, manifiesto y registros JSON, esquema validable y un ejemplo ficticio con origen de Specification fijado por commit.
+- Herramienta local de solo lectura, validación de estructura/relaciones y recuperación selectiva; 26 pruebas superadas y [evidencia](development/CORE_TEST_REPORT.md) documentada. No se ha probado seguridad, concurrencia, interoperabilidad de IA ni conformidad integral.
+- Registro de P-009 y estado de fase 3; no se crea todavía un Template para investigaciones reales o release.
+
 ## 2026-12-29 — Specification v0.1 aprobada
 
 - El mantenedor aprobó P-008 (D-018), fijando Specification 0.1.0; fase 2 cerrada y fase 3 abierta. No se publica una release funcional ni se afirma conformidad.
