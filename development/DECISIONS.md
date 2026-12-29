@@ -25,12 +25,22 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 
 | ID | Cuestión | Estado / momento |
 |---|---|---|
-| P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Pendiente; Fase 1. |
-| P-002 | Seleccionar licencia para documentación y herramientas. | Pendiente; Fase 1–2. |
+| P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Revisión documental preparada; aprobación pendiente (Fase 1). |
+| P-002 | Seleccionar licencia para documentación y herramientas. | Opciones comparadas; pendiente de aprobación (Fase 1–2). |
 | P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Pendiente; Fase 2–3. |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
-| P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Pendiente; Fase 1, 4 y 8. |
-| P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | Pendiente; Fase 1, 8 y 10. |
+| P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
+| P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR/FEDS y medidas candidatas propuestas; metodología y umbrales pendientes de aprobación (Fases 1, 8 y 10). |
+
+## Propuestas de fundamentación (2026-12-29)
+
+[FOUNDATION.md](FOUNDATION.md) registra la justificación, alternativas, consecuencias y fuentes de las siguientes propuestas; ninguna modifica una decisión D aprobada ni constituye licencia o requisito normativo:
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-007 | Validar Core documental mínimo, integración por referencias y los 14 requisitos candidatos F1-R01–F1-R14; mantener las herramientas especializadas y los adaptadores avanzados fuera del MVP. | Pendiente de revisión humana; fundamentación §4. |
+
+P-002: recomendación CC BY 4.0 para especificación/documentación y Apache-2.0 para software; alternativa MIT para software. Pendiente de elección, revisión de titularidad y delimitación de alcance. P-006: DSR y FEDS son candidatos, no metodología aprobada; pruebas sintéticas antes de cualquier pilotaje real.
 
 ## Procedimiento de evolución
 
