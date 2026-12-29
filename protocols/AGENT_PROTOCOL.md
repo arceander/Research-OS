@@ -1,6 +1,6 @@
 # Research-OS Agent Protocol v0.1
 
-**Versión candidata:** 0.1.0-draft.1 · **Fecha:** 2026-12-29 · **Estado:** propuesta P-011, fase 4.  
+**Versión de desarrollo aprobada:** 0.1.0-draft.1 · **Fecha:** 2026-12-29 · **Estado:** P-011 aprobada por el mantenedor (D-021), fase 4; no certificación, release ni autorización de uso con datos reales.  
 **Base:** [Specification 0.1.0](../specification/SPECIFICATION.md), especialmente RO-003–007, 010, 013–014, 017–020; [Core v0.1](../core/README.md), D-009 y D-019. Este protocolo es independiente de proveedor; [Security Protocol](SECURITY_PROTOCOL.md) gobierna clasificación, permisos, incidentes y recuperación. Los términos normativos se usan según Specification.
 
 ## 1. Autoridad y límites (AP-01)
