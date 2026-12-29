@@ -1,6 +1,6 @@
 # Research-OS Core v0.1
 
-**Versión del prototipo:** 0.1.0-draft.1 · **Estado:** propuesta de implementación para revisión (fase 3). La especificación [0.1.0](../specification/SPECIFICATION.md) está aprobada; este Core no es una release estable ni acredita conformidad completa.
+**Versión del prototipo:** 0.1.0-draft.1 · **Estado:** prototipo aprobado por el mantenedor (D-019, fase 3). La especificación [0.1.0](../specification/SPECIFICATION.md) está aprobada; este Core no es una release estable ni acredita conformidad completa.
 
 ## 1. Objetivo y decisiones de representación
 
@@ -12,7 +12,7 @@ Materializar C-01–C-06 en una instancia sintética sencilla, portable y legibl
 | Solo JSON | Estructura verificable | Instrucciones y recorridos humanos incómodos |
 | Markdown + JSON selectivo | Entrada comprensible y registros verificables | Requiere editor de texto y validador opcional |
 
-Se propone la tercera. No hay bases de datos, servicios externos obligatorios, motor vectorial, workflows, scripts de publicación ni sincronización. El índice y gobernanza se integran en el manifiesto para no crear archivos innecesarios. Los registros de estado, decisiones y evidencia quedan separados por su autoridad y frecuencia de actualización. La fuente canónica de cada registro es el JSON correspondiente; la guía no duplica decisiones científicas.
+Se aprobó la tercera (D-019). No hay bases de datos, servicios externos obligatorios, motor vectorial, workflows, scripts de publicación ni sincronización. El índice y gobernanza se integran en el manifiesto para no crear archivos innecesarios. Los registros de estado, decisiones y evidencia quedan separados por su autoridad y frecuencia de actualización. La fuente canónica de cada registro es el JSON correspondiente; la guía no duplica decisiones científicas.
 
 ## 2. Contrato físico provisional del perfil sintético
 
@@ -29,7 +29,7 @@ Los identificadores locales son `DEC-001`, `EV-001` y `ROLE-...`; la identidad d
 
 El manifiesto declara la versión exacta 0.1.0 de Specification y el commit fijado del estándar, versión del prototipo y módulos/extensiones vacíos. Este perfil excluye por ahora instancias reales o módulos activados para evitar simular compatibilidad todavía no implementada. La política declarativa de permisos no concede acceso técnico. Los roles humanos y las aprobaciones del ejemplo son ficticios.
 
-[core.schema.json](core.schema.json) define el perfil con JSON Schema 2020-12 (https://json-schema.org/draft/2020-12). El esquema comprueba forma y tipos; las relaciones entre registros y la comprobación de rutas y checksum se realizan en el validador, no se presume que JSON Schema pueda demostrar veracidad o privacidad. La representación es candidata P-009; los perfiles reales, dependencias de módulos y adaptación a otros alojamientos se desarrollarán por fases.
+[core.schema.json](core.schema.json) define el perfil con JSON Schema 2020-12 (https://json-schema.org/draft/2020-12). El esquema comprueba forma y tipos; las relaciones entre registros y la comprobación de rutas y checksum se realizan en el validador, no se presume que JSON Schema pueda demostrar veracidad o privacidad. La representación quedó aprobada mediante D-019 (P-009); los perfiles reales, dependencias de módulos y adaptación a otros alojamientos se desarrollarán por fases.
 
 ## 3. Demostración
 
