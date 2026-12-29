@@ -2,6 +2,10 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Specification v0.1 aprobada
+
+- El mantenedor aprobó P-008 (D-018), fijando Specification 0.1.0; fase 2 cerrada y fase 3 abierta. No se publica una release funcional ni se afirma conformidad.
+
 ## 2026-12-29 — Specification v0.1 (borrador en revisión)
 
 - Incorporación de [Specification v0.1](specification/SPECIFICATION.md), identificador 0.1.0-draft.1: 20 requisitos normativos candidatos, seis contratos lógicos, reglas de dependencias, versionado y conformidad, con trazabilidad a la fundamentación y pruebas previstas.
