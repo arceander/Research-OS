@@ -2,6 +2,11 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Protocolos v0.1 aprobados
+
+- P-010 y P-011 aprobadas (D-020/D-021); fase 4 cerrada dentro del alcance sintético demostrado (62/62 pruebas registradas). Se conservan identificadores de desarrollo y limitaciones.
+- Fase 5 preparada como siguiente hito, detenida por indicación del mantenedor hasta nueva conversación. No se inicia trabajo de módulos, no se cambian permisos ni se publica release.
+
 ## 2026-12-29 — Protocolos v0.1 (candidatos en revisión)
 
 - [Security Protocol](protocols/SECURITY_PROTOCOL.md) y [Agent Protocol](protocols/AGENT_PROTOCOL.md), 0.1.0-draft.1, trazados a Specification y decisiones aprobadas.
