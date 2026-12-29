@@ -101,7 +101,7 @@ class TemplateTests(unittest.TestCase):
 
     def test_manifest_version_tampering(self):
         create(self.a,"SYN-ALPHA")
-        m=manifest(self.a);m["standard"]["source"]=m["standard"]["source"].replace("ae7a6b15a9e6f5981ed7c03afc40cbccb01fe293","0"*40)
+        m=manifest(self.a);m["standard"]["source"]=m["standard"]["source"].replace(json.loads((ROOT/"template/source-lock.json").read_text())["source_commit"],"0"*40)
         dump(self.a/"manifest.json",m)
         with self.assertRaises(ValueError):
             verify(self.a)

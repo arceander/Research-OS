@@ -116,7 +116,34 @@ def validate_transition(before, after):
         raise CoreError("transition changes fixed instance or standard")
     if not set(ae) <= set(be):
         raise CoreError("module removal would lose lifecycle history")
+    historical = indexed(old.json("decisions.json")["records"],"historical decision")
     decisions = indexed(new.json("decisions.json")["records"],"decision")
+    old_evidence = indexed(old.json("evidence.json")["records"],"historical evidence")
+    new_evidence = indexed(new.json("evidence.json")["records"],"evidence")
+    # This is a lifecycle comparison, not a general decision-edit API. A valid
+    # snapshot alone does not establish that its historical decisions are intact.
+    require_refs(historical, decisions, "historical decision")
+    consolidated = {"approved", "superseded", "revoked"}
+    for did, previous in historical.items():
+        if previous["status"] not in consolidated:
+            continue
+        current = decisions[did]
+        linked = set(previous["evidence_refs"])
+        if previous["approval"] is not None:
+            linked.add(previous["approval"]["record_ref"])
+        if any(key not in new_evidence or old_evidence[key] != new_evidence[key] for key in linked):
+            raise CoreError("historical decision evidence changed during lifecycle transition")
+        if current == previous:
+            continue
+        if (previous["status"] != "approved" or current["status"] != "superseded"
+                or {**current, "status": previous["status"]} != previous):
+            raise CoreError("historical decision changed during lifecycle transition")
+        # A replacement is explicit and new, with a distinct newly recorded
+        # approval reference. Structure is not proof of actual human authority.
+        successor = [d for key, d in decisions.items() if key not in historical
+                     and d["status"] == "approved" and d["replaces"] == did]
+        if (len(successor) != 1 or successor[0]["approval"]["record_ref"] in old_evidence):
+            raise CoreError("historical decision replacement requires a fresh approval reference")
     for i, prev in ae.items():
         current = be[i]
         if any(prev[k] != current[k] for k in ("version","contract_sha256","configuration")):

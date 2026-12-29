@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Próxima fase:** 8 — Validación integral; no iniciada hasta nueva autorización expresa del mantenedor.
+**Fase en curso (rama candidata):** 8 — Validación integral; reinicio autorizado; pruebas externas y cobertura de identificación pendientes.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -17,7 +17,7 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 5. Módulos | Contrato y seis módulos iniciales | Completada y aprobada (alcance sintético) |
 | 6. Template | Plantilla autónoma | Completada y aprobada (alcance sintético) |
 | 7. Inicialización | Initializer adaptativo | Completada y aprobada (alcance sintético) |
-| 8. Validación | Matriz de pruebas e informe | Pendiente |
+| 8. Validación | Matriz de pruebas e informe | Candidata abierta (no aprobada) |
 | 9. Consolidación | Primera release estable y traducción | Pendiente |
 | 10. Pilotaje | Evaluación en investigaciones reales | Pendiente |
 
@@ -91,9 +91,19 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida:** un usuario puede obtener una instancia funcional mediante lenguaje natural y aprobar su configuración. Evidencia local preliminar: diálogo guiado y confirmación exacta sintética; revisión del diseño aprobada por el mantenedor; evaluación de comprensión libre/usabilidad reservada para fase 8. No alterar el criterio del Master Plan.
 
+## Fase 8: validación integral — candidata abierta
+
+- F8-01 — PR #8 rechazada por el mantenedor y cerrada sin integración; rama histórica conservada. Reinicio desde revisión aprobada de fase 7.
+- F8-02 — [Protocolo candidato](validation/VALIDATION_PROTOCOL.md) y pruebas fijados antes de ejecutar; trazabilidad a V-01–V-12, X-01–X-04 y RO-001–RO-020.
+- F8-03 — Baseline: 133/133 regresiones; matriz local 24/27 repetida; dos fallos críticos y un fallo de cobertura. Correcciones de integridad longitudinal y frontera de verificación autorizadas por el mantenedor, versionadas en distribución candidata `0.1.0-draft.2`.
+- F8-04 — Retest: 143/143 pruebas (10 nuevas), 26/27 subcasos locales en dos ejecuciones idénticas en observaciones; V07c sigue fallido. [Informe](development/VALIDATION_REPORT.md#8-actualización-vigente--correcciones-autorizadas-retest-de-draft2). No conformidad global.
+- F8-05 — P-006 criterios de V-11/V-12 aprobados; [paquete externo](validation/external/README.md) preparado. Pendientes: nueva conversación, asistentes independientes y prueba humana, permisos remotos efectivos, cobertura de identificación, otras limitaciones del informe. No considerar evidencia pendiente como superada.
+
+**Puerta de salida:** conservar resultados, correcciones y repetición, resolver fallos y completar evidencias según Master Plan/Specification; revisión expresa del mantenedor. No iniciar fase 9 ni publicar release, usar datos reales o integrar candidata hasta autorización.
+
 ## Próximo paso
 
-Fase 7 aprobada y cerrada dentro del alcance sintético. No iniciar fase 8 (matriz de validación integral) hasta nueva instrucción expresa del mantenedor; entonces recuperar contexto mediante AGENTS.md. No se autoriza todavía pilotaje, datos reales, cambios de permisos ni release.
+Completar ensayo externo y decidir alcance de P-021 (evaluación de detección/minimización). Mantener versión anterior recuperable; no migración automática. Fase 8 no cerrada.
 
 ## Acuerdos y cuestiones
 

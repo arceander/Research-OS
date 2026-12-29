@@ -2,6 +2,12 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Fase 8 reiniciada (candidata, no aprobada)
+
+- PR #8 rechazada y cerrada sin merge; rama histórica intacta. Protocolo y matriz nuevos desde SHA aprobado de fase 7.
+- Base 133/133 pruebas; 24/27 subcasos locales en dos ejecuciones. Correcciones versionadas autorizadas: integridad longitudinal, inventario confiable y proceso aislado de verificación; Template/Initializer `0.1.0-draft.2`, contratos sin cambio, versión anterior recuperable.
+- Retest 143/143 pruebas y 26/27 subcasos repetidos sin cambiar oráculos; sigue fallido V07c. P-006 criterios aprobados; paquete externo preparado; V04/V12 y controles efectivos pendientes. No conformidad, no integración ni fase 9.
+
 ## 2026-12-29 — Initializer v0.1 aprobado
 
 - P-016/P-017 aprobadas expresamente por el mantenedor (D-026/D-027); fase 7 cerrada en alcance sintético, con 133/133 pruebas registradas. Se conserva la versión ensayada 0.1.0-draft.1.
