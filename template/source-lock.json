@@ -1,0 +1,39 @@
+{
+  "template_version": "0.1.0-draft.1",
+  "standard_version": "0.1.0",
+  "core_version": "0.1.0-draft.1",
+  "module_profile_version": "0.1.0-draft.1",
+  "source_commit": "ae7a6b15a9e6f5981ed7c03afc40cbccb01fe293",
+  "files": {
+    "LICENSE": "fae502f38fee7edd322e90a72d17b9dc9eb69c2f2112511f150300d43f295cc1",
+    "LICENSES/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "requirements-dev.txt": "6425d624457173343d33aaba11db965ba361f84528056b2786b56c9c32baecc3",
+    "specification/SPECIFICATION.md": "434a84808f35d4be27cbdd371e67f34b155bbe5cf22fb44fef279855d5b52ca7",
+    "protocols/AGENT_PROTOCOL.md": "b4596e4f1ae63985817ba0318f345376ea6cb71eb23bc9e658f1bfa5396545b9",
+    "protocols/SECURITY_PROTOCOL.md": "16c7bd60c2b771430379dbc35a04dd18f5437299df0ff2dd5dd74c8be788c89e",
+    "core/core.schema.json": "a4185beb454c22a050bd4d92d01e0a156d2862cc6a9c8690c166fb02c7e5bba7",
+    "modules/module.schema.json": "c20e553448d0768f018d3447ddcda9c9df9e05cb34bed2ebb195e4b88a7f2e0e",
+    "tools/core_check.py": "9b75842dd7558094ae5438e5f2903ee12d07eda83f1f0172e5cf0a66067d2896",
+    "tools/module_check.py": "c615287e741e1438993cfbab07512914825a650a437831d2284bda6d86d5660c",
+    "modules/design/contract.json": "464a27366192b9979bbddeef793a4f39ff8e507eed28aa36fb2cb32deaa1bd8a",
+    "modules/literature/contract.json": "e7a05d801a6273b72b252178e5eeb9ecd34b8666f0abb98a0109b7f63646e0ec",
+    "modules/mixed/contract.json": "4af41b4aab0a9b9382924a458348d76db69a44c384c6d4b2a8a21f86f13ca335",
+    "modules/publication/contract.json": "252e7557cb8fc4fced206067641ab02f2095dd0e4a37c08f6e6b79e616ae3817",
+    "modules/qualitative/contract.json": "380558450fd427631395610fd4835dfe976da237a6b718c9053db16987d31502",
+    "modules/quantitative/contract.json": "3aa39b5477bd61f53b19f7b557484fcbadd49efa9f4b51f0f85a0e62a927e654",
+    "core/README.md": "ee5b7581c96dc3a3d3fb74a9275974b2836e45ea4dc64cd06f59469722602621",
+    "modules/README.md": "3ddbfac9355e588026b61d3da3b7b8a432e0c82eee1bd2750cae8f3cd1c157c7"
+  },
+  "source_inputs": {
+    "examples/core-synthetic/manifest.json": "e90f50ca8743f1352e14284d85a62a2fb41b667a6c1f87ef19526be6d9fe8323",
+    "examples/core-synthetic/decisions.json": "de38a0d7cfc08a7fd0ec24ccccf5605140b8e2b10a7707e1f1f71925d9c82e70",
+    "examples/core-synthetic/evidence.json": "b6c35f7fa8d85cb65483e4f6b4575c27dd961eb57a03a0cdb361434beb42bdc3"
+  },
+  "template_files": {
+    "template/verify.py": "36bfa7d0d779f2e52b51f498d481e397014b62c7e5327dbe6971f1bb400afcc9",
+    "template/INSTANCE_README.md": "4739eeed77a2d372e3ffda1ed009fe21ff3f12bb085d39dda7cccbcce4859390",
+    "template/INSTANCE_AGENTS.md": "fe14e5a2fd24e07f52be8ff1cf6e155330d49e7afe922fcfb6b040e1eebd28e4",
+    "tools/template_pack.py": "48a07cdbea73cd9a65a75abbeae86ea3dcc2956a0005f5d6817a69ee9964c116"
+  }
+}
