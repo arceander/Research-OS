@@ -30,7 +30,7 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 |---|---|---|
 | P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
 | P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
-| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Pendiente; Fase 2–3. |
+| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos propuestos; rutas, esquemas y representación concreta pendientes (Fase 3). |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
 | P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
 | P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
@@ -48,6 +48,14 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 - **D-015 (resuelve P-002):** CC BY 4.0 + Apache-2.0 frente a CC BY-SA/MIT/GPL; favorece reutilización documentada y compatibilidad permisiva. Alcance y exclusiones en [LICENSE](../LICENSE). Solo se conceden derechos que el proyecto pueda licenciar; verificar titularidad de aportaciones y materiales de terceros antes de incorporarlos. Las instancias científicas conservan su propio régimen de derechos y datos.
 - **D-016 (resuelve P-007):** se acepta el Core documental frente a plataforma centralizada o documentos sin contrato; reduce dependencia y mantenimiento. No implica aprobar rutas concretas ni afirmar conformidad.
 - **D-017 (resuelve la parte metodológica de P-006):** se elige DSR frente a evaluación exclusiva de usabilidad o DBR como metodología general; FEDS es un marco de evaluación candidato, no protocolo final aprobado. Medidas, umbrales, evaluación con participantes y revisión ética permanecen pendientes según el plan.
+
+## Propuesta de especificación (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-008 | Aprobar [Specification v0.1](../specification/SPECIFICATION.md): 20 requisitos RO-001–RO-020, seis contratos lógicos C-01–C-06, estados de decisión/verificación, extensión y dependencias, versionado MAJOR.MINOR.PATCH adaptado y criterios de conformidad sin dispensa de controles críticos. | Borrador 0.1.0-draft.1; pendiente de revisión del mantenedor. |
+
+P-008 concreta la arquitectura D-016 y los candidatos F1-R01–F1-R14, sin cambiar las decisiones fundacionales. Alternativas: definir rutas y esquemas ahora (prematuro antes de validar contratos) o posponer criterios de conformidad (complicaría trazabilidad). La propuesta conserva el Core mínimo, exige versiones fijadas y deja los esquemas físicos para fase 3; no acredita ninguna implementación.
 
 ## Procedimiento de evolución
 
