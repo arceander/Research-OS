@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Próxima fase:** 5 — Módulos; pendiente de inicio por instrucción expresa del mantenedor.
+**Fase actual:** 5 — Módulos; candidato sintético en revisión humana.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -14,7 +14,7 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 2. Especificación | Specification v0.1 | Completada y aprobada |
 | 3. Core | Core v0.1 | Completada y aprobada (prototipo sintético) |
 | 4. Protocolos | Agent y Security Protocol | Completada y aprobada (alcance sintético) |
-| 5. Módulos | Contrato y seis módulos iniciales | Siguiente; no iniciada |
+| 5. Módulos | Contrato y seis módulos iniciales | Candidato implementado y probado; pendiente de aprobación |
 | 6. Template | Plantilla autónoma | Pendiente |
 | 7. Inicialización | Initializer adaptativo | Pendiente |
 | 8. Validación | Matriz de pruebas e informe | Pendiente |
@@ -61,10 +61,16 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida de fase 4:** pruebas iniciales de permisos, seguridad y continuidad superadas; límites explícitos y revisión humana. No afirmar conformidad global.
 
-## Próximo paso: fase 5 (no iniciada)
+## Fase 5: Módulos — revisión
 
-El mantenedor aprobó ambos protocolos y solicitó una pausa antes de la fase 5, que retomará en una nueva conversación. Al recibir su instrucción de continuar, leer AGENTS.md, ROADMAP.md, decisiones vigentes y los contratos de extensión y dependencias de Specification §6, además de la sección pertinente del Master Plan. La fase 5 tiene por objeto el contrato común y los seis módulos iniciales previstos (literatura, diseño, cuantitativo, cualitativo, mixto y publicación). Esta anotación recupera el alcance ya aprobado, no inicia su diseño o implementación. No habilitar investigaciones reales ni automatizar permisos hasta comprobación efectiva de la infraestructura; completar pruebas integrales en fase 8.
+- F5-01 — [Contrato común y perfil](modules/README.md) propuestos; esquema portable, compatibilidad, autoridades, dependencias, versiones, permisos y ciclo de vida.
+- F5-02 — Seis contratos iniciales y registros ficticios, independientes salvo Mixed Methods (Quantitative + Qualitative).
+- F5-03 — Laboratorio local [ejecutable](examples/modules-synthetic/README.md): composición, recuperación selectiva y comprobación de transición; sin escrituras sobre instancias existentes.
+- F5-04 — 39 pruebas nuevas + 62 regresiones superadas, [informe](development/MODULE_TEST_REPORT.md). No validación real de permisos, datos o metodología.
+- F5-05 — P-012/P-013 pendientes de aprobación por el mantenedor.
+
+**Puerta de salida:** módulos activables y combinables sin inconsistencias con Core; pruebas y ejemplos. Evidencia inicial sintética disponible; pendiente revisión humana. No iniciar fase 6 (Template) ni habilitar investigaciones reales antes de las comprobaciones necesarias.
 
 ## Acuerdos y cuestiones
 
-Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Todavía no hay módulos, skills, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
+Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos candidatos sintéticos; todavía no hay Initializer, Template, skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
