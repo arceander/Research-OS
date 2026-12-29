@@ -1,6 +1,8 @@
 # Fase 1 — Fundamentación de Research-OS
 
-**Fecha:** 2026-12-29 · **Estado:** propuesta para revisión del mantenedor · **Base:** [Master Plan v0.1](MASTER_PLAN.md) y [decisiones vigentes](DECISIONS.md). No es una especificación normativa, revisión sistemática ni resultado de validación funcional.
+**Fecha:** 2026-12-29 · **Estado:** informe de fundamentación aceptado el 2026-12-29 (fotografía de la propuesta previa a aprobación) · **Base:** [Master Plan v0.1](MASTER_PLAN.md) y [decisiones vigentes](DECISIONS.md). No es una especificación normativa, revisión sistemática ni resultado de validación funcional.
+
+**Resolución posterior:** el mantenedor aprobó el alcance mínimo, la doble licencia CC BY 4.0/Apache-2.0 y Design Science Research como metodología. Fase 1 cerrada. Véase [DECISIONS.md](DECISIONS.md) (D-015–D-017) para normas vigentes; las formulaciones de propuestas pendientes en este informe conservan el estado histórico en que fueron sometidas a revisión. FEDS, los requisitos normativos concretos, las pruebas y los umbrales siguen pendientes.
 
 ## 1. Preguntas, alcance y método (F1-01)
 
