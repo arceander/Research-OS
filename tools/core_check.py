@@ -124,6 +124,10 @@ def report_check(root):
     reader = Reader(root)
     manifest = reader.json("manifest.json")
     check_shape(manifest, "manifest")  # Check the synthetic profile before opening other files.
+    return check_core_data(reader, manifest)
+
+def check_core_data(reader, manifest):
+    """Validate the base Core data with the caller-supplied base manifest shape."""
     reader.text("AGENTS.md")
     reader.text("README.md")
     data = {"manifest":manifest, **{k:reader.json(k+".json") for k in DATA[1:]}}
