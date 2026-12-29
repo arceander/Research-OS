@@ -1,4 +1,4 @@
-# Protocolo de entrevista portable (candidato, fase 7)
+# Protocolo de entrevista portable (aprobado en alcance sintético, fase 7)
 
 Este documento orienta a una persona o a cualquier asistente que use Initializer 0.1.0-draft.1. No amplía permisos ni sustituye AGENTS.md, Security Protocol o Agent Protocol. Para la herramienta de laboratorio, usar [README](README.md). No es una skill instalada.
 

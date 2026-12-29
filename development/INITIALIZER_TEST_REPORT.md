@@ -1,6 +1,6 @@
 # Initializer v0.1 — informe de pruebas locales (fase 7)
 
-**Fecha:** 2026-12-29. Candidato 0.1.0-draft.1, P-016/P-017 pendientes de aprobación. Base probada: main `867f13c32999b214b52cc8cf5c8d815d8504b18f`, archivos de ejecución, fixtures y tests recuperados por SHA de blob de esa revisión. Python 3.12.16; jsonschema 4.26.0. No se usaron participantes, datos reales, credenciales ni conectores en las pruebas.
+**Fecha:** 2026-12-29. Prototipo 0.1.0-draft.1 aprobado por el mantenedor en alcance sintético (D-026/D-027, 2026-12-29). Base probada: main `867f13c32999b214b52cc8cf5c8d815d8504b18f`, archivos de ejecución, fixtures y tests recuperados por SHA de blob de esa revisión. Python 3.12.16; jsonschema 4.26.0. No se usaron participantes, datos reales, credenciales ni conectores en las pruebas.
 
 ## Resultados
 
@@ -27,4 +27,4 @@ python -m unittest discover -s tests -v
 - Se demuestra el camino local desde un diálogo guiado, configuración JSON revisable y confirmación exacta simulada hasta una instancia funcional según las verificaciones de Template. Los dos recorridos narrativos de INTERVIEW.md son ejemplos escritos, no conversaciones medidas con personas o LLM. No se midió comprensión libre del lenguaje natural, interoperabilidad de IA, carga cognitiva, latencia o tokens.
 - No se implementa ni verifica identidad, firma, unicidad global, control efectivo de permisos o aprobación crítica remota. La huella vincula revisión y ruta en un entorno local confiable, no impide que un programa calcule una confirmación o altere archivos; no se probó concurrencia maliciosa ni ejecución con distribución hostil. No tratarlo como barrera de seguridad. Las capacidades solicitadas nunca otorgan acceso.
 - El inventario, plantillas, esquemas, contratos, protocolos y versiones aprobados no se modificaron. Se mantiene la aprobación ficticia de Template y el borrador externo como snapshot de revisión, no segunda fuente canónica. La confirmación del operador no autoriza datos reales ni cambios remotos.
-- La puerta de salida tiene evidencia técnica inicial de V-01 en laboratorio; aprobación del diseño y revisión humana del incremento pendientes. No se afirma que un usuario no técnico haya completado autónomamente una entrevista libre ni que funcione con diversos modelos. Esa evaluación se reserva para fase 8; no iniciar esa fase sin instrucción expresa.
+- La puerta de salida tiene evidencia técnica inicial de V-01 en laboratorio; aprobación del diseño y revisión humana del incremento registradas por el mantenedor. No se afirma que un usuario no técnico haya completado autónomamente una entrevista libre ni que funcione con diversos modelos. Esa evaluación se reserva para fase 8; no iniciar esa fase sin instrucción expresa.

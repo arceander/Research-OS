@@ -1,6 +1,6 @@
-# Research-OS Initializer v0.1 — candidato sintético
+# Research-OS Initializer v0.1 — prototipo sintético aprobado
 
-**Revisión:** 0.1.0-draft.1 · fase 7 · P-016/P-017 pendientes de aprobación. Depende de [Specification 0.1.0](../specification/SPECIFICATION.md), [Core](../core/README.md), [Modules](../modules/README.md), [Template](../template/README.md) 0.1.0-draft.1 y los protocolos [Agent](../protocols/AGENT_PROTOCOL.md) y [Security](../protocols/SECURITY_PROTOCOL.md). No es release ni autorización de uso real.
+**Revisión:** 0.1.0-draft.1 · fase 7 · P-016/P-017 aprobadas por el mantenedor (D-026/D-027). Depende de [Specification 0.1.0](../specification/SPECIFICATION.md), [Core](../core/README.md), [Modules](../modules/README.md), [Template](../template/README.md) 0.1.0-draft.1 y los protocolos [Agent](../protocols/AGENT_PROTOCOL.md) y [Security](../protocols/SECURITY_PROTOCOL.md). No es release ni autorización de uso real.
 
 ## 1. Contrato y alternativas
 
@@ -12,7 +12,7 @@ Initializer transforma una entrevista en **una propuesta de configuración revis
 | Skill específica de un proveedor con escritura directa | Conversacional, pero acopla el estándar al modelo y dificulta verificar inferencias y efectos. |
 | Protocolo conversacional portable + configuración declarativa + ejecución determinista | Separa diálogo, revisión y efectos; permite IA o uso manual; coste: normalizar respuestas y revisar un resumen. |
 
-Se propone la tercera. El prototipo incluye [guía para cualquier asistente](INTERVIEW.md) y herramienta Python local `tools/initializer.py`, sin llamadas a modelos, conectores, git o red. El perfil admite solo información inventada y no reveladora. En una aplicación futura, el adaptador de conversación puede traducir respuestas a las opciones del contrato; no puede dar por hecho ninguna respuesta. No se instala ninguna skill comercial o dependiente de proveedor.
+Se aprueba la tercera. El prototipo incluye [guía para cualquier asistente](INTERVIEW.md) y herramienta Python local `tools/initializer.py`, sin llamadas a modelos, conectores, git o red. El perfil admite solo información inventada y no reveladora. En una aplicación futura, el adaptador de conversación puede traducir respuestas a las opciones del contrato; no puede dar por hecho ninguna respuesta. No se instala ninguna skill comercial o dependiente de proveedor.
 
 ## 2. Flujo mínimo
 
@@ -47,7 +47,7 @@ El borrador se conserva como archivo de revisión **fuera de la instancia**; no 
 
 ## 4. Demostración local
 
-Desde una copia confiable de este candidato con Python 3.12 y dependencias de Template instaladas:
+Desde una copia confiable de este prototipo con Python 3.12 y dependencias de Template instaladas:
 
 ```bash
 python tools/initializer.py interview --out ../review-alpha.json

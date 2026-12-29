@@ -2,6 +2,11 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Initializer v0.1 aprobado
+
+- P-016/P-017 aprobadas expresamente por el mantenedor (D-026/D-027); fase 7 cerrada en alcance sintético, con 133/133 pruebas registradas. Se conserva la versión ensayada 0.1.0-draft.1.
+- Fase 8 no iniciada hasta nueva instrucción expresa. Sin datos reales, permisos, release ni conformidad global.
+
 ## 2026-12-29 — Initializer v0.1 (candidato en revisión)
 
 - Entrevista adaptativa portable, recomendaciones separadas de selección explícita, configuración declarativa local revisable y confirmación exacta vinculada a contenido y destino; delegación al empaquetador aprobado.

@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Fase en curso:** 7 — Initializer adaptativo, candidato implementado y pendiente de aprobación; fase 8 no iniciada.
+**Próxima fase:** 8 — Validación integral; no iniciada hasta nueva autorización expresa del mantenedor.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -16,7 +16,7 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 4. Protocolos | Agent y Security Protocol | Completada y aprobada (alcance sintético) |
 | 5. Módulos | Contrato y seis módulos iniciales | Completada y aprobada (alcance sintético) |
 | 6. Template | Plantilla autónoma | Completada y aprobada (alcance sintético) |
-| 7. Inicialización | Initializer adaptativo | Candidato sintético implementado; pendiente de aprobación |
+| 7. Inicialización | Initializer adaptativo | Completada y aprobada (alcance sintético) |
 | 8. Validación | Matriz de pruebas e informe | Pendiente |
 | 9. Consolidación | Primera release estable y traducción | Pendiente |
 | 10. Pilotaje | Evaluación en investigaciones reales | Pendiente |
@@ -81,20 +81,20 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida:** dos instancias sintéticas autónomas inicializables sin depender del contenido mutable central. Cumplida en laboratorio y aprobada por el mantenedor. No operaciones reales ni release.
 
-## Fase 7: Initializer — candidato en revisión
+## Fase 7: Initializer — completada
 
-- F7-01 — [Contrato y alternativas](initializer/README.md): entrevista portable, configuración declarativa, ejecución mediante Template existente; P-016/P-017 pendientes.
+- F7-01 — [Contrato y alternativas](initializer/README.md): entrevista portable, configuración declarativa, ejecución mediante Template existente; P-016/P-017 aprobadas (D-026/D-027).
 - F7-02 — [Protocolo de entrevista](initializer/INTERVIEW.md): preguntas adaptativas, clasificación previa, recomendaciones y selección explícita, revisión de capacidades/permisos, ejemplos narrativos ficticios.
 - F7-03 — `tools/initializer.py`: diálogo guiado local, borrador JSON revisable, confirmación vinculada al contenido y destino, creación sintética y verificación por Template. Sin otorgamiento de permisos ni cambios de versiones.
 - F7-04 — 19 pruebas nuevas + 114 regresiones superadas ([informe](development/INITIALIZER_TEST_REPORT.md)); dos perfiles generados y verificados, pruebas de bloqueo y alteración. No evaluación con personas ni varios LLM.
-- F7-05 — Revisión humana y aprobación de P-016/P-017 pendientes. El criterio técnico se demuestra de manera inicial con opciones de lenguaje natural guiadas y datos ficticios; no se declara interoperabilidad ni se inicia fase 8.
+- F7-05 — Revisión humana y aprobación expresa de P-016/P-017 (D-026/D-027). El criterio técnico se demuestra de manera inicial con opciones de lenguaje natural guiadas y datos ficticios; no se declara interoperabilidad ni se inicia fase 8.
 
-**Puerta de salida:** un usuario puede obtener una instancia funcional mediante lenguaje natural y aprobar su configuración. Evidencia local preliminar: diálogo guiado y confirmación exacta sintética; revisión del diseño pendiente y evaluación de comprensión libre/usabilidad reservada para fase 8. No alterar el criterio del Master Plan.
+**Puerta de salida:** un usuario puede obtener una instancia funcional mediante lenguaje natural y aprobar su configuración. Evidencia local preliminar: diálogo guiado y confirmación exacta sintética; revisión del diseño aprobada por el mantenedor; evaluación de comprensión libre/usabilidad reservada para fase 8. No alterar el criterio del Master Plan.
 
 ## Próximo paso
 
-Resolver revisión y aprobación de la fase 7 antes de integrar. Solo después, por instrucción expresa del mantenedor, iniciar fase 8 (matriz de validación integral), recuperando contexto mediante AGENTS.md. No se autoriza todavía pilotaje, datos reales, cambios de permisos ni release.
+Fase 7 aprobada y cerrada dentro del alcance sintético. No iniciar fase 8 (matriz de validación integral) hasta nueva instrucción expresa del mantenedor; entonces recuperar contexto mediante AGENTS.md. No se autoriza todavía pilotaje, datos reales, cambios de permisos ni release.
 
 ## Acuerdos y cuestiones
 
-Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; existe Template aprobada en alcance sintético; existe candidato Initializer local pendiente de aprobación; todavía no hay skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
+Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; existe Template aprobada en alcance sintético; existe Initializer local aprobado en alcance sintético; todavía no hay skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
