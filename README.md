@@ -6,7 +6,7 @@ Research-OS busca proporcionar memoria persistente y versionada, independiente d
 
 ## Estado
 
-**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa está aprobada y la especificación v0.1 está en revisión. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
+**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
 
 ## Arquitectura
 
@@ -26,7 +26,7 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 | [Decisiones](development/DECISIONS.md) | Registro autorizado de decisiones de diseño y cuestiones pendientes. |
 | [Hoja de ruta](ROADMAP.md) | Estado actual, hitos y próximo trabajo. |
 | [Fundamentación](development/FOUNDATION.md) | Revisión comparativa, base de requisitos y propuestas de evaluación aprobadas en cuanto a alcance y metodología. |
-| [Specification v0.1](specification/SPECIFICATION.md) | Borrador de requisitos, contratos lógicos y conformidad; pendiente de aprobación. |
+| [Specification v0.1](specification/SPECIFICATION.md) | Requisitos, contratos lógicos y conformidad aprobados (0.1.0). |
 | [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
 | [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
 
