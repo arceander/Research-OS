@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "id": "DEC-001",
+      "subject": "Criterio de clasificación del inventario de prueba",
+      "scope": "Caso ficticio de tarjetas",
+      "proposal": "Clasificar por forma",
+      "status": "approved",
+      "rationale": "La forma permite probar un vínculo simple entre decisión y evidencia sintética.",
+      "date": "2026-12-29",
+      "date_unknown_reason": null,
+      "approval": {
+        "role": "ROLE-RESEARCHER",
+        "date": "2026-12-29",
+        "record_ref": "EV-001"
+      },
+      "evidence_refs": [
+        "EV-001"
+      ],
+      "replaces": null,
+      "contribution": {
+        "responsible_role": "ROLE-RESEARCHER",
+        "assistant_role": "ROLE-ASSISTANT",
+        "model": null
+      }
+    }
+  ]
+}
