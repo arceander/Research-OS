@@ -2,6 +2,11 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Modules v0.1 aprobados
+
+- P-012 y P-013 aprobadas (D-022/D-023); fase 5 cerrada dentro del alcance sintético demostrado (101/101 pruebas registradas); se conservan las versiones ensayadas y las limitaciones.
+- Fase 6 preparada como siguiente hito, detenida por indicación del mantenedor hasta nueva conversación. No se inicia Template, no se cambian permisos ni se publica release.
+
 ## 2026-12-29 — Modules v0.1 (candidato en revisión)
 
 - Contrato declarativo y perfil módulo-aware 0.1.0-draft.1, esquema JSON, seis contratos opcionales y laboratorio de registros sintéticos; Mixed depende de Quantitative y Qualitative.
