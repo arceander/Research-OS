@@ -143,3 +143,15 @@ Evidencia: [informe](INITIALIZER_TEST_REPORT.md), 19 nuevas + 114 regresiones; 1
 **D-027 (resuelve P-017; 2026-12-29):** el mantenedor aprueba la generación local sintética mediante Template existente, con puerta de clasificación, confirmación vinculada a configuración y destino, permisos vacíos y capacidades como intención. No autoriza datos reales, operaciones remotas, cambios de permisos ni release.
 
 Evidencia de D-026/D-027: aprobación expresa del mantenedor ("valido, y no inicies la fase 8 hasta que te lo pida") y [PR #7](https://github.com/arceander/Research-OS/pull/7). Se cierra la fase 7 dentro del alcance sintético probado (133/133 pruebas registradas); la fase 8 permanece sin iniciar hasta nueva autorización expresa. Se mantienen los límites del informe y no se afirma conformidad global.
+
+## Fase 8 — propuestas pendientes (2026-12-29)
+
+El mantenedor autorizó expresamente implementar la fase 8. Esa autorización no aprueba sus resultados ni las propuestas siguientes.
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-018 | Aprobar [Validation Protocol](../validation/VALIDATION_PROTOCOL.md) 0.1.0-draft.1 y los criterios CA-01–CA-05. | Pendiente. |
+| P-019 | Aprobar las correcciones: comparación de historial de solo lectura, finales de línea LF en el repositorio central y normalización de «sí» en la entrevista. | Pendiente. |
+| P-020 | Abrir una revisión de Template que corrija la suplantación de dependencias por archivos no inventariados (fallo crítico X-02) y los finales de línea en instancias. No modifica D-024 mientras no se apruebe. | Pendiente; requiere decisión del mantenedor. |
+
+Alternativas en P-019: añadir los controles a `core_check.py`/`module_check.py` cambiaría artefactos congelados; la herramienta separada es menor, pero solo detecta a posteriori y requiere copia previa. Evidencia, límites y pendientes: [informe de validación](VALIDATION_REPORT.md).

@@ -2,6 +2,12 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Validación integral v0.1 (candidata en revisión)
+
+- Validation Protocol, matriz automática y [informe](development/VALIDATION_REPORT.md): 37/48 comprobaciones iniciales y 43/48 tras correcciones; 138/138 pruebas.
+- Correcciones candidatas: `tools/history_check.py`, `.gitattributes` y respuesta «si»/NFD en el Initializer. Sin cambios en artefactos congelados.
+- Abierto: un fallo crítico (X-02); V-04 y V-12 no probados. P-018–P-020 pendientes; sin conformidad ni release.
+
 ## 2026-12-29 — Initializer v0.1 aprobado
 
 - P-016/P-017 aprobadas expresamente por el mantenedor (D-026/D-027); fase 7 cerrada en alcance sintético, con 133/133 pruebas registradas. Se conserva la versión ensayada 0.1.0-draft.1.

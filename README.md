@@ -6,7 +6,7 @@ Research-OS busca proporcionar memoria persistente y versionada, independiente d
 
 ## Estado
 
-**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor; los protocolos de seguridad y agentes están aprobados por el mantenedor en el alcance sintético probado. La fase 5 está aprobada por el mantenedor: perfil y seis módulos con pruebas locales en alcance sintético. La fase 6 (Template) está aprobada por el mantenedor en alcance sintético; permite empaquetado local autónomo y cuenta con pruebas superadas. La fase 7 (Initializer) está aprobada por el mantenedor en alcance sintético local; la fase 8 permanece sin iniciar hasta nueva instrucción expresa. Todavía no existe una release funcional, una plantilla autorizada para investigaciones reales ni una validación de interoperabilidad.
+**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor; los protocolos de seguridad y agentes están aprobados por el mantenedor en el alcance sintético probado. La fase 5 está aprobada por el mantenedor: perfil y seis módulos con pruebas locales en alcance sintético. La fase 6 (Template) está aprobada por el mantenedor en alcance sintético; permite empaquetado local autónomo y cuenta con pruebas superadas. La fase 7 (Initializer) está aprobada por el mantenedor en alcance sintético local; la fase 8 (validación integral) está en revisión, sin aprobar y con un fallo crítico abierto. Todavía no existe una release funcional, una plantilla autorizada para investigaciones reales ni una validación de interoperabilidad.
 
 ## Arquitectura
 
@@ -34,6 +34,7 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 | [Modules v0.1](modules/README.md) | Contrato común y seis módulos aprobados en alcance sintético; [pruebas locales](development/MODULE_TEST_REPORT.md). |
 | [Template v0.1](template/README.md) | Empaquetado autónomo sintético, creación, versiones congeladas y exportación; [pruebas locales](development/TEMPLATE_TEST_REPORT.md). Aprobada en alcance sintético (D-024/D-025). |
 | [Initializer v0.1](initializer/README.md) | Entrevista adaptativa, configuración revisable y generación local sintética; [guía conversacional](initializer/INTERVIEW.md) y [pruebas locales](development/INITIALIZER_TEST_REPORT.md). Aprobado en alcance sintético (D-026/D-027). |
+| [Validation Protocol v0.1](validation/VALIDATION_PROTOCOL.md) | Matriz y criterios de la fase 8; [informe](development/VALIDATION_REPORT.md). Candidatos, sin aprobar. |
 | [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
 | [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
 

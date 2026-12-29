@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Próxima fase:** 8 — Validación integral; no iniciada hasta nueva autorización expresa del mantenedor.
+**Fase en curso:** 8 — Validación integral; candidata en revisión, no aprobada.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -17,7 +17,7 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 5. Módulos | Contrato y seis módulos iniciales | Completada y aprobada (alcance sintético) |
 | 6. Template | Plantilla autónoma | Completada y aprobada (alcance sintético) |
 | 7. Inicialización | Initializer adaptativo | Completada y aprobada (alcance sintético) |
-| 8. Validación | Matriz de pruebas e informe | Pendiente |
+| 8. Validación | Matriz de pruebas e informe | Candidata en revisión (fallo crítico abierto) |
 | 9. Consolidación | Primera release estable y traducción | Pendiente |
 | 10. Pilotaje | Evaluación en investigaciones reales | Pendiente |
 
@@ -91,10 +91,20 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida:** un usuario puede obtener una instancia funcional mediante lenguaje natural y aprobar su configuración. Evidencia local preliminar: diálogo guiado y confirmación exacta sintética; revisión del diseño aprobada por el mantenedor; evaluación de comprensión libre/usabilidad reservada para fase 8. No alterar el criterio del Master Plan.
 
+## Fase 8: Validación integral — candidata en revisión
+
+- F8-01 — [Validation Protocol](validation/VALIDATION_PROTOCOL.md) con criterios fijados antes de ejecutar (P-018, pendiente).
+- F8-02 — Matriz automática `tools/validation_run.py`: 37/48 en la línea base y 43/48 tras correcciones.
+- F8-03 — Correcciones candidatas sin modificar artefactos congelados (P-019, pendiente); 138/138 pruebas.
+- F8-04 — [Informe](development/VALIDATION_REPORT.md) con resultados, limitaciones y repetición.
+- F8-05 — Pendiente: fallo crítico X-02, V-04 en entornos independientes, V-12 con personas y revisión del mantenedor.
+
+**Puerta de salida:** informe con resultados observados, limitaciones, correcciones y pruebas repetidas. El informe candidato existe; su aceptación y el cierre de la fase corresponden al mantenedor.
+
 ## Próximo paso
 
-Fase 7 aprobada y cerrada dentro del alcance sintético. No iniciar fase 8 (matriz de validación integral) hasta nueva instrucción expresa del mantenedor; entonces recuperar contexto mediante AGENTS.md. No se autoriza todavía pilotaje, datos reales, cambios de permisos ni release.
+Revisión y auditoría independiente de la fase 8, y decisión sobre P-018–P-020. No iniciar fase 9. No se autoriza pilotaje, datos reales, cambios de permisos ni release.
 
 ## Acuerdos y cuestiones
 
-Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; existe Template aprobada en alcance sintético; existe Initializer local aprobado en alcance sintético; todavía no hay skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
+Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; existe Template aprobada en alcance sintético; existe Initializer local aprobado en alcance sintético; todavía no hay skills de producción, automatizaciones de producción, ni pruebas completas de seguridad o interoperabilidad.
