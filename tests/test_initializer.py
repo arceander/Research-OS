@@ -45,6 +45,13 @@ class InitializerTests(unittest.TestCase):
         self.assertEqual(plan["not_selected"], ["literature"])
         self.assertEqual(plan["governance"]["permissions"], [])
 
+    def test_yes_answer_without_accent_or_decomposed(self):
+        for yes in ("si", "si\u0301"):
+            inputs = iter(["solo ficticio", "SYN-GAMMA", "mixto", yes, "ninguno", "ninguno", "ninguno"])
+            with self.subTest(yes=yes):
+                plan = init.interview(lambda _: next(inputs), lambda _: None)
+                self.assertTrue(plan["answers"]["integration"])
+
     def test_stops_classification_before_id(self):
         for value in ("real", "incierto", "material no reconocido"):
             prompts = []

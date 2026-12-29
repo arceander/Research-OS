@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import unicodedata
 
 from template_pack import IDS, ROOT, create, digest, load
 
@@ -120,7 +121,7 @@ def generate(plan, destination, confirmation):
 
 
 def select(prompt, options, ask):
-    value = ask(prompt).strip().lower()
+    value = unicodedata.normalize("NFC", ask(prompt)).strip().lower()
     if value not in options:
         raise ValueError("unknown answer; no interpretation")
     return options[value]
@@ -147,7 +148,7 @@ def interview(ask=input, tell=print):
                        "mixto":"mixed", "otro":"other", "por decidir":"undecided"}, ask)
     integration = False
     if approach == "mixed":
-        integration = select("¿Quieres simular integración de ambos resultados? (sí / no): ", {"sí":True, "no":False}, ask)
+        integration = select("¿Quieres simular integración de ambos resultados? (sí / no): ", {"sí":True, "si":True, "no":False}, ask)
     needs = list_answer("¿Qué otras funciones necesitas? (literature, design, publication; separadas por coma, o ninguno): ", NEEDS, ask)
     recommended = recommendations(approach, integration, needs)
     tell("Recomendación, no selección: " + (", ".join(recommended) or "ninguno"))
