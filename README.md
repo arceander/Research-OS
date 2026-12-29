@@ -6,7 +6,7 @@ Research-OS busca proporcionar memoria persistente y versionada, independiente d
 
 ## Estado
 
-**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa se encuentra en revisión. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
+**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa está aprobada. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
 
 ## Arquitectura
 
@@ -25,7 +25,7 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 | [Master Plan v0.1](development/MASTER_PLAN.md) | Línea base aprobada: propósito, principios, arquitectura, alcance, requisitos, entregables, fases y criterios de validación. |
 | [Decisiones](development/DECISIONS.md) | Registro autorizado de decisiones de diseño y cuestiones pendientes. |
 | [Hoja de ruta](ROADMAP.md) | Estado actual, hitos y próximo trabajo. |
-| [Fundamentación](development/FOUNDATION.md) | Revisión comparativa y propuestas de requisitos y evaluación; pendiente de validación humana. |
+| [Fundamentación](development/FOUNDATION.md) | Revisión comparativa, base de requisitos y propuestas de evaluación aprobadas en cuanto a alcance y metodología. |
 | [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
 | [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
 
@@ -33,6 +33,6 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 
 Utilizar información sintética en ejemplos y pruebas. No incorporar datos personales, pseudonimizados, sensibles, secretos ni referencias a investigaciones privadas. No confundir acceso público con autorización de tratamiento de datos ni con concesión de licencia.
 
-**Licencia:** selección pendiente. No se ha adoptado aún una licencia de distribución abierta concreta.
+**Licencias:** CC BY 4.0 para documentación/especificaciones originales; Apache-2.0 para software, scripts y herramientas originales. Consulta [LICENSE](LICENSE) para alcance y exclusiones.
 
 El idioma de desarrollo inicial es el español; está prevista una traducción al inglés tras las primeras pruebas funcionales.
