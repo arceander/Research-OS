@@ -23,6 +23,7 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 | D-015 | CC BY 4.0 para especificación/documentación original; Apache-2.0 para código, scripts y herramientas originales. | Aprobada por el mantenedor, 2026-12-29. |
 | D-016 | Core documental mínimo, integración por referencias y módulos opcionales. Los requisitos candidatos de fundamentación orientan la Specification; su redacción normativa se revisará en fase 2. | Aprobada por el mantenedor, 2026-12-29. |
 | D-017 | Design Science Research (DSR) como metodología de desarrollo y evaluación del estándar. | Aprobada por el mantenedor, 2026-12-29. |
+| D-018 | Specification v0.1 (0.1.0): requisitos RO-001–RO-020, contratos C-01–C-06, estados, dependencias, versionado adaptado y conformidad. | Aprobada por el mantenedor, 2026-12-29. |
 
 ## Decisiones pendientes de la fase de fundamentación y diseño
 
@@ -30,7 +31,7 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 |---|---|---|
 | P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
 | P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
-| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Pendiente; Fase 2–3. |
+| P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Contratos lógicos aprobados (D-018); rutas, esquemas y representación concreta pendientes (Fase 3). |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
 | P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
 | P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
@@ -41,13 +42,23 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 
 | ID | Propuesta | Estado |
 |---|---|---|
-| P-007 | Validar Core documental mínimo, integración por referencias y los 14 requisitos candidatos F1-R01–F1-R14; mantener las herramientas especializadas y los adaptadores avanzados fuera del MVP. | Resuelta por D-016; requisitos normativos pendientes de revisión en fase 2. |
+| P-007 | Validar Core documental mínimo, integración por referencias y los 14 requisitos candidatos F1-R01–F1-R14; mantener las herramientas especializadas y los adaptadores avanzados fuera del MVP. | Resuelta por D-016; requisitos normativos aprobados por D-018. |
 
 **Aprobaciones (29-12-2026):** el mantenedor validó expresamente las tres recomendaciones presentadas al finalizar la fundamentación y autorizó iniciar fase 2. Evidencia: confirmación del mantenedor e integración del [PR #1](https://github.com/arceander/Research-OS/pull/1).
 
 - **D-015 (resuelve P-002):** CC BY 4.0 + Apache-2.0 frente a CC BY-SA/MIT/GPL; favorece reutilización documentada y compatibilidad permisiva. Alcance y exclusiones en [LICENSE](../LICENSE). Solo se conceden derechos que el proyecto pueda licenciar; verificar titularidad de aportaciones y materiales de terceros antes de incorporarlos. Las instancias científicas conservan su propio régimen de derechos y datos.
 - **D-016 (resuelve P-007):** se acepta el Core documental frente a plataforma centralizada o documentos sin contrato; reduce dependencia y mantenimiento. No implica aprobar rutas concretas ni afirmar conformidad.
 - **D-017 (resuelve la parte metodológica de P-006):** se elige DSR frente a evaluación exclusiva de usabilidad o DBR como metodología general; FEDS es un marco de evaluación candidato, no protocolo final aprobado. Medidas, umbrales, evaluación con participantes y revisión ética permanecen pendientes según el plan.
+
+## Propuesta de especificación (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-008 | Aprobar [Specification v0.1](../specification/SPECIFICATION.md): 20 requisitos RO-001–RO-020, seis contratos lógicos C-01–C-06, estados de decisión/verificación, extensión y dependencias, versionado MAJOR.MINOR.PATCH adaptado y criterios de conformidad sin dispensa de controles críticos. | Resuelta por D-018; especificación 0.1.0 aprobada. |
+
+P-008 concreta la arquitectura D-016 y los candidatos F1-R01–F1-R14, sin cambiar las decisiones fundacionales. Alternativas: definir rutas y esquemas ahora (prematuro antes de validar contratos) o posponer criterios de conformidad (complicaría trazabilidad). La propuesta conserva el Core mínimo, exige versiones fijadas y deja los esquemas físicos para fase 3; no acredita ninguna implementación.
+
+**D-018 (resuelve P-008):** el mantenedor aprobó la especificación y autorizó proseguir el 2026-12-29. Evidencia: confirmación expresa e integración del [PR #2](https://github.com/arceander/Research-OS/pull/2). Se fija la versión de especificación aprobada 0.1.0; no es una release funcional. La materialización física y las pruebas se desarrollan en fases posteriores.
 
 ## Procedimiento de evolución
 
