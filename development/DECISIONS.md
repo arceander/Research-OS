@@ -2,7 +2,7 @@
 
 **Línea base:** 2026-12-29 · Master Plan v0.1.
 
-Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consensuadas y aprobadas por el mantenedor el 29 de diciembre de 2026. La licencia concreta (D-014) permanece pendiente. El Master Plan conserva la fotografía de aprobación. D-011 aprueba investigar y diseñar el requisito, no afirma una capacidad de desidentificación ya desarrollada.
+Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consensuadas y aprobadas por el mantenedor el 29 de diciembre de 2026. La selección concreta de licencia y las decisiones de fundamentación se aprobaron posteriormente el mismo día; se registran abajo. El Master Plan conserva la fotografía de aprobación. D-011 aprueba investigar y diseñar el requisito, no afirma una capacidad de desidentificación ya desarrollada.
 
 | ID | Decisión | Estado |
 |---|---|---|
@@ -19,28 +19,35 @@ Este archivo es el registro vigente. Las decisiones D-001 a D-014 fueron consens
 | D-011 | Incorporar una capacidad de minimización, detección y desidentificación de evidencias, con control humano y evaluación futura. | Aprobada. |
 | D-012 | Desarrollar inicialmente módulos de literatura, diseño, investigación cuantitativa, cualitativa, mixta y publicación. | Aprobada. |
 | D-013 | Documentar el diseño y los resultados de validación para una eventual publicación científica. | Aprobada. |
-| D-014 | Licencia abierta como orientación; la elección concreta se realizará antes de distribuir formalmente el estándar. | Orientación aprobada; licencia pendiente. |
+| D-014 | Licencia abierta como orientación; la elección concreta se realizará antes de distribuir formalmente el estándar. | Aprobada; concretada por D-015. |
+| D-015 | CC BY 4.0 para especificación/documentación original; Apache-2.0 para código, scripts y herramientas originales. | Aprobada por el mantenedor, 2026-12-29. |
+| D-016 | Core documental mínimo, integración por referencias y módulos opcionales. Los requisitos candidatos de fundamentación orientan la Specification; su redacción normativa se revisará en fase 2. | Aprobada por el mantenedor, 2026-12-29. |
+| D-017 | Design Science Research (DSR) como metodología de desarrollo y evaluación del estándar. | Aprobada por el mantenedor, 2026-12-29. |
 
 ## Decisiones pendientes de la fase de fundamentación y diseño
 
 | ID | Cuestión | Estado / momento |
 |---|---|---|
-| P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Revisión documental preparada; aprobación pendiente (Fase 1). |
-| P-002 | Seleccionar licencia para documentación y herramientas. | Opciones comparadas; pendiente de aprobación (Fase 1–2). |
+| P-001 | Identificar soluciones y estándares de referencia y sus criterios de comparación. | Resuelta; revisión documental y Fase 1 aprobadas. |
+| P-002 | Seleccionar licencia para documentación y herramientas. | Resuelta por D-015. |
 | P-003 | Determinar contratos, rutas, esquemas e identificadores del Core y módulos. | Pendiente; Fase 2–3. |
 | P-004 | Definir mecanismos de desidentificación, verificación humana y controles preventivos. | Pendiente; Fase 2, 4 y 8. |
 | P-005 | Comprobar interoperabilidad, concurrencia, autonomía y límites de conectores. | Revisión documental y lectura por un conector realizadas; pruebas de concurrencia, permisos e interoperabilidad pendientes (Fases 4 y 8). |
-| P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR/FEDS y medidas candidatas propuestas; metodología y umbrales pendientes de aprobación (Fases 1, 8 y 10). |
+| P-006 | Determinar enfoque de evaluación científica y criterios cuantitativos de éxito. | DSR aprobada (D-017); FEDS como marco candidato, diseño evaluativo y umbrales pendientes (Fases 8 y 10). |
 
-## Propuestas de fundamentación (2026-12-29)
+## Resolución de fundamentación (2026-12-29)
 
-[FOUNDATION.md](FOUNDATION.md) registra la justificación, alternativas, consecuencias y fuentes de las siguientes propuestas; ninguna modifica una decisión D aprobada ni constituye licencia o requisito normativo:
+[FOUNDATION.md](FOUNDATION.md) registra la justificación, alternativas, consecuencias y fuentes de las siguientes propuestas; con las resoluciones posteriores consignadas a continuación:
 
 | ID | Propuesta | Estado |
 |---|---|---|
-| P-007 | Validar Core documental mínimo, integración por referencias y los 14 requisitos candidatos F1-R01–F1-R14; mantener las herramientas especializadas y los adaptadores avanzados fuera del MVP. | Pendiente de revisión humana; fundamentación §4. |
+| P-007 | Validar Core documental mínimo, integración por referencias y los 14 requisitos candidatos F1-R01–F1-R14; mantener las herramientas especializadas y los adaptadores avanzados fuera del MVP. | Resuelta por D-016; requisitos normativos pendientes de revisión en fase 2. |
 
-P-002: recomendación CC BY 4.0 para especificación/documentación y Apache-2.0 para software; alternativa MIT para software. Pendiente de elección, revisión de titularidad y delimitación de alcance. P-006: DSR y FEDS son candidatos, no metodología aprobada; pruebas sintéticas antes de cualquier pilotaje real.
+**Aprobaciones (29-12-2026):** el mantenedor validó expresamente las tres recomendaciones presentadas al finalizar la fundamentación y autorizó iniciar fase 2. Evidencia: confirmación del mantenedor e integración del [PR #1](https://github.com/arceander/Research-OS/pull/1).
+
+- **D-015 (resuelve P-002):** CC BY 4.0 + Apache-2.0 frente a CC BY-SA/MIT/GPL; favorece reutilización documentada y compatibilidad permisiva. Alcance y exclusiones en [LICENSE](../LICENSE). Solo se conceden derechos que el proyecto pueda licenciar; verificar titularidad de aportaciones y materiales de terceros antes de incorporarlos. Las instancias científicas conservan su propio régimen de derechos y datos.
+- **D-016 (resuelve P-007):** se acepta el Core documental frente a plataforma centralizada o documentos sin contrato; reduce dependencia y mantenimiento. No implica aprobar rutas concretas ni afirmar conformidad.
+- **D-017 (resuelve la parte metodológica de P-006):** se elige DSR frente a evaluación exclusiva de usabilidad o DBR como metodología general; FEDS es un marco de evaluación candidato, no protocolo final aprobado. Medidas, umbrales, evaluación con participantes y revisión ética permanecen pendientes según el plan.
 
 ## Procedimiento de evolución
 
