@@ -1,6 +1,6 @@
-# Research-OS Modules v0.1 — candidato
+# Research-OS Modules v0.1 — prototipo aprobado
 
-**Perfil de extensión 0.1.0-draft.1;** compatible de manera experimental con Specification 0.1.0 y Core 0.1.0-draft.1. Propuesta P-012/P-013, no aprobada todavía. No es release, Template ni permiso para datos reales.
+**Perfil de extensión 0.1.0-draft.1;** compatible de manera experimental con Specification 0.1.0 y Core 0.1.0-draft.1. Propuestas P-012/P-013 aprobadas por el mantenedor (D-022/D-023, 2026-12-29) en alcance sintético. No es release, Template ni permiso para datos reales.
 
 ## Alternativas
 
