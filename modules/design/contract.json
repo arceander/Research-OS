@@ -1,0 +1,47 @@
+{
+  "id": "design",
+  "version": "0.1.0-draft.1",
+  "title": "Research Design",
+  "purpose": "Preguntas, objetivos, métodos, muestreo y ética; decisiones aprobadas solo en Core.",
+  "standard_versions": [
+    "0.1.0"
+  ],
+  "core_versions": [
+    "0.1.0-draft.1"
+  ],
+  "profile": "0.1.0-draft.1",
+  "compatibility_evidence": "development/MODULE_TEST_REPORT.md",
+  "dependencies": {},
+  "authority": "module.design",
+  "inputs": [
+    "decisions",
+    "evidence",
+    "module references (optional unless explicitly required)"
+  ],
+  "output": "modules/design/records.json",
+  "permissions_requested": [
+    "read:decisions",
+    "read:evidence",
+    "read:module.design",
+    "record_progress:module.design"
+  ],
+  "sensitivity": "synthetic-only; no real records, credentials, personal or pseudonymized data",
+  "validation": "common contract, type fields, unique IDs, references and dependencies; no scientific verification",
+  "activation": "review compatibility and scope; record approved synthetic Core decision; validate complete candidate before use",
+  "retirement": "retain contract and records; block active dependents; record approved decision; no automatic deletion",
+  "recovery": "restore authorized snapshot; validate versions, digest, links and lifecycle",
+  "record_kinds": {
+    "question": {
+      "question": "Pregunta de investigación",
+      "objective": "Objetivo relacionado"
+    },
+    "method": {
+      "approach": "Diseño o método",
+      "sampling": "Muestreo o justificación de no aplicación"
+    },
+    "ethics": {
+      "review": "Estado de revisión ética",
+      "constraints": "Restricciones o cuestión pendiente"
+    }
+  }
+}
