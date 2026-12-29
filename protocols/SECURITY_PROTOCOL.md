@@ -1,6 +1,6 @@
 # Research-OS Security Protocol v0.1
 
-**Versión candidata:** 0.1.0-draft.1 · **Fecha:** 2026-12-29 · **Estado:** propuesta P-010, fase 4; no certificación, release ni autorización de uso con datos reales.  
+**Versión de desarrollo aprobada:** 0.1.0-draft.1 · **Fecha:** 2026-12-29 · **Estado:** P-010 aprobada por el mantenedor (D-020), fase 4; no certificación, release ni autorización de uso con datos reales.  
 **Base normativa:** [Specification 0.1.0](../specification/SPECIFICATION.md), especialmente RO-001, 007–010, 014, 017–020 y C-01/C-05/C-06; D-009–D-011 y D-019. Se emplea DEBE/NO DEBE/DEBERÍA/PUEDE con el significado de Specification. El [Agent Protocol](AGENT_PROTOCOL.md) gobierna ejecución y aportaciones; este archivo gobierna acceso, información y protección. No sustituye normativa ni procedimientos de una institución.
 
 ## 1. Modelo de amenazas y límites de confianza
