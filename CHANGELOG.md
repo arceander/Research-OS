@@ -2,6 +2,10 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Core v0.1 aprobado
+
+- P-009 aprobada (D-019); fase 3 cerrada, fase 4 abierta. El perfil sintético conserva su identificador de prototipo y sus límites; no constituye release.
+
 ## 2026-12-29 — Core v0.1 (prototipo sintético en revisión)
 
 - Materialización de los seis contratos mediante Markdown, manifiesto y registros JSON, esquema validable y un ejemplo ficticio con origen de Specification fijado por commit.
