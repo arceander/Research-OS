@@ -6,7 +6,7 @@ Research-OS busca proporcionar memoria persistente y versionada, independiente d
 
 ## Estado
 
-**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor; los protocolos de seguridad y agentes están aprobados por el mantenedor en el alcance sintético probado. La fase 5 está aprobada por el mantenedor: perfil y seis módulos con pruebas locales en alcance sintético. La fase 6 (Template) está pendiente de inicio. Todavía no existe una release funcional del estándar, una plantilla utilizable ni una validación de interoperabilidad.
+**En desarrollo.** Existe una base documental aprobada (Master Plan v0.1). Consulta la [hoja de ruta](ROADMAP.md) para el estado vigente; la fundamentación comparativa y la especificación v0.1 están aprobadas; existe un prototipo Core sintético con pruebas locales y aprobación del mantenedor; los protocolos de seguridad y agentes están aprobados por el mantenedor en el alcance sintético probado. La fase 5 está aprobada por el mantenedor: perfil y seis módulos con pruebas locales en alcance sintético. La fase 6 (Template) dispone de un candidato local sintético con pruebas superadas, pendiente de aprobación. Todavía no existe una release funcional, una plantilla autorizada para investigaciones reales ni una validación de interoperabilidad.
 
 ## Arquitectura
 
@@ -32,6 +32,7 @@ La implementación inicial empleará formatos abiertos, recuperación selectiva 
 | [Agent Protocol v0.1](protocols/AGENT_PROTOCOL.md) | Autorizaciones, recuperación selectiva, concurrencia, contribución y traspaso; aprobado (D-021). |
 | [Pruebas de protocolos](development/PROTOCOL_TEST_REPORT.md) | Evidencia local y límites; no son permisos efectivos de GitHub ni evaluación de IA. |
 | [Modules v0.1](modules/README.md) | Contrato común y seis módulos aprobados en alcance sintético; [pruebas locales](development/MODULE_TEST_REPORT.md). |
+| [Template v0.1](template/README.md) | Empaquetado autónomo sintético, creación, versiones congeladas y exportación; [pruebas locales](development/TEMPLATE_TEST_REPORT.md). Pendiente de aprobación. |
 | [AGENTS.md](AGENTS.md) | Instrucciones operativas para quienes desarrollen el estándar con asistencia de IA. |
 | [Historial de cambios](CHANGELOG.md) | Evolución documental y futuras releases. |
 

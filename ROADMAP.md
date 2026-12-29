@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-29  
 **Línea base:** Master Plan v0.1 aprobado.  
 **Release del estándar:** ninguna.  
-**Próxima fase:** 6 — Template; pendiente de inicio por instrucción expresa del mantenedor.
+**Próxima fase:** 6 — Template; candidato probado, pendiente de aprobación del mantenedor.
 
 La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](development/MASTER_PLAN.md#10-hoja-de-ruta-y-criterios-de-salida). El estado cambia cuando haya evidencia del trabajo realizado; los criterios de salida del plan no se rebajan unilateralmente.
 
@@ -15,7 +15,7 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 | 3. Core | Core v0.1 | Completada y aprobada (prototipo sintético) |
 | 4. Protocolos | Agent y Security Protocol | Completada y aprobada (alcance sintético) |
 | 5. Módulos | Contrato y seis módulos iniciales | Completada y aprobada (alcance sintético) |
-| 6. Template | Plantilla autónoma | Siguiente; no iniciada |
+| 6. Template | Plantilla autónoma | Candidata; pruebas locales superadas, pendiente de aprobación |
 | 7. Inicialización | Initializer adaptativo | Pendiente |
 | 8. Validación | Matriz de pruebas e informe | Pendiente |
 | 9. Consolidación | Primera release estable y traducción | Pendiente |
@@ -71,10 +71,16 @@ La tabla es la vista operativa de la secuencia aprobada en [Master Plan §10](de
 
 **Puerta de salida:** módulos activables y combinables sin inconsistencias con Core en el laboratorio; pruebas y ejemplos disponibles y revisión humana aprobada. No habilitar investigaciones reales antes de las comprobaciones necesarias.
 
-## Próximo paso: fase 6 (no iniciada)
+## Fase 6: Template — candidata en revisión
 
-El mantenedor aprobó P-012/P-013 y pidió detener el desarrollo antes de fase 6. Al recibir nueva instrucción, recuperar contexto mediante AGENTS.md, ROADMAP.md, decisiones vigentes y Master Plan §10; consultar los contratos Core, protocolos y Modules. La fase 6 empaquetará una estructura replicable con versión fijada, instrucciones de creación/exportación y dos instancias sintéticas autónomas inicializables sin depender del contenido mutable central. Validar decisiones de diseño antes de integrar; no iniciar Initializer ni operaciones reales.
+- F6-01 — [Diseño de plantilla](template/README.md), P-014/P-015, versión 0.1.0-draft.1: distribución local congelada y estructura independiente.
+- F6-02 — Empaquetador local `tools/template_pack.py`, sin sobreescritura, perfiles sintéticos y referencia con huellas; verificador autónomo y guías de entrada.
+- F6-03 — Dos instancias generables (Core sin módulos y Mixed + Quantitative + Qualitative), instrucciones de creación, contexto, copia/exportación y restauración local.
+- F6-04 — 13 pruebas nuevas y 101 regresiones superadas; [informe](development/TEMPLATE_TEST_REPORT.md). Sin autorización, permisos remotos ni validación integral.
+- F6-05 — Pendiente la aprobación humana de P-014/P-015 y la integración del incremento. No iniciar fase 7.
+
+**Puerta de salida:** dos instancias sintéticas autónomas inicializables sin depender del contenido mutable central. Cumplida técnicamente en laboratorio; pendiente revisión del mantenedor. Tras aprobación y nueva instrucción expresa, fase 7 — Initializer adaptativo. No operaciones reales ni release.
 
 ## Acuerdos y cuestiones
 
-Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; todavía no hay Initializer, Template, skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.
+Consultar [DECISIONS.md](development/DECISIONS.md). Los prototipos son sintéticos: detección y preparación de marcadores ficticios, no desidentificación fiable; política declarativa y comprobaciones en laboratorio, no barrera de seguridad. Hay módulos aprobados en alcance sintético; existe Template candidata sintética; todavía no hay Initializer, skills de producción, automatizaciones de producción, pruebas integrales de seguridad o interoperabilidad.

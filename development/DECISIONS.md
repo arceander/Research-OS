@@ -109,3 +109,12 @@ Evidencia de D-022/D-023: aprobación expresa del mantenedor e instrucción de i
 Para una nueva decisión, registrar ID, fecha, propuesta, alternativas y justificación, efectos, estado, aprobador cuando conste, referencia a evidencia y decisión que sustituye si procede. Conservar decisiones anteriores como sustituidas en lugar de borrarlas. No marcar aprobación ni validación sin evidencia. Las decisiones históricas no se modifican silenciosamente.
 
 Si un cambio afecta al alcance fundacional, requiere aprobación y revisión de los documentos relacionados. Las decisiones meramente operativas y reversibles se documentan cuando aporten trazabilidad. No registrar información privada en este repositorio público.
+
+## Fase 6 — propuestas en revisión (2026-12-29)
+
+| ID | Propuesta | Estado |
+|---|---|---|
+| P-014 | Distribución local autónoma Template 0.1.0-draft.1, empaquetada a partir de revisión aprobada fija, con referencia local, inventario de huellas, versiones exactas y licencias; no fork ni sincronización. | Implementada como candidata sintética; pendiente de aprobación. |
+| P-015 | Creación explícita de carpeta nueva con ID sintético, solo módulos seleccionados y compatibles, registros científicos vacíos, permisos declarados vacíos, acta de aprobación ficticia; guía de creación/exportación y verificador local; sin creación automática de repositorio ni Initializer. | Implementada como candidata sintética; pendiente de aprobación. |
+
+P-014 compara un fork o dependencia de main, un paquete autocontenido y un servicio de inicialización. Se recomienda paquete autocontenido por D-002/D-005/D-008/D-016: pequeño coste en almacenamiento a cambio de autonomía y trazabilidad, sin mantenimiento de un servicio. Las huellas de un inventario confiable no son firmas. La referencia congelada no se convierte en autoridad de decisiones locales. P-015 evita incorporar registros ajenos a la nueva instancia y evita permisos implícitos. Se conservan el esquema Core y el contrato de módulo aprobados; la creación explícita no desarrolla la entrevista adaptativa de fase 7. Véanse [Template](../template/README.md) y [pruebas](TEMPLATE_TEST_REPORT.md). La configuración sintética no constituye una aprobación científica real ni autorización para datos reales, publicación o permisos. Los límites de fase 4/5 siguen vigentes. No integrar en main hasta aprobar ambas propuestas; no iniciar fase 7 hasta nueva instrucción.

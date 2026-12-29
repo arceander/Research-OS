@@ -2,6 +2,12 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Template v0.1 (candidata en revisión)
+
+- Plantilla autónoma sintética 0.1.0-draft.1: empaquetador local, referencia aprobada congelada, verificación de huellas y versiones, guías e instrucciones de exportación/copias.
+- Dos perfiles inicializables independientes (Core solo y Mixed con dependencias), 114/114 pruebas locales (13 nuevas + 101 regresiones); [informe](development/TEMPLATE_TEST_REPORT.md).
+- P-014/P-015 pendientes de aprobación; fase 7 no iniciada. No repositorios reales, cambios de permisos, release ni conformidad.
+
 ## 2026-12-29 — Modules v0.1 aprobados
 
 - P-012 y P-013 aprobadas (D-022/D-023); fase 5 cerrada dentro del alcance sintético demostrado (101/101 pruebas registradas); se conservan las versiones ensayadas y las limitaciones.
