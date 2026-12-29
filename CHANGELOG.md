@@ -2,6 +2,11 @@
 
 Este registro documenta cambios relevantes del desarrollo del estándar. No representa una release funcional mientras no se haya validado y etiquetado una versión publicada.
 
+## 2026-12-29 — Template v0.1 aprobada
+
+- P-014/P-015 aprobadas por el mantenedor (D-024/D-025); fase 6 cerrada en alcance sintético, con 114/114 pruebas registradas. Se conserva la revisión ensayada 0.1.0-draft.1 y los límites del informe.
+- Fase 7 preparada como próximo hito; no iniciada hasta nueva conversación e instrucción expresa. Sin datos reales, cambios de permisos ni release.
+
 ## 2026-12-29 — Template v0.1 (candidata en revisión)
 
 - Plantilla autónoma sintética 0.1.0-draft.1: empaquetador local, referencia aprobada congelada, verificación de huellas y versiones, guías e instrucciones de exportación/copias.

@@ -1,6 +1,6 @@
-# Research-OS Template v0.1 — candidato sintético
+# Research-OS Template v0.1 — prototipo sintético aprobado
 
-**Template 0.1.0-draft.1** · fase 6 · propuestas P-014/P-015, pendientes de aprobación. Specification 0.1.0, Core y Module Profile 0.1.0-draft.1, protocolos aprobados en fase 4. No es release ni autorización para datos reales.
+**Template 0.1.0-draft.1** · fase 6 · P-014/P-015 aprobadas por el mantenedor (D-024/D-025). Specification 0.1.0, Core y Module Profile 0.1.0-draft.1, protocolos aprobados en fase 4. No es release ni autorización para datos reales.
 
 ## Diseño
 
@@ -10,11 +10,11 @@
 | Carpeta copiable con contratos congelados | Portable, auditable y editable sin IA. Coste pequeño de distribuir documentos y herramientas de referencia. |
 | Servicio de inicialización o sincronización | Añade dependencias, permisos, mantenimiento y riesgo. Fuera de fase 6. |
 
-Se propone la segunda: un empaquetador local explícito crea una carpeta nueva con Core y solo los módulos elegidos; el catálogo congelado de seis contratos está separado como referencia, no como seis autoridades activas. No instala módulos por inferencia ni crea un proyecto remoto. El perfil sigue siendo sintético, con ID `SYN-...`, permisos declarados vacíos, aprobación ficticia y un acta ficticia de inicialización. No contiene registros científicos de ejemplo ajenos; los registros especializados comienzan vacíos. La versión de Specification y el commit aprobado de fase 5 se fijan en el manifiesto; el inventario de distribución especifica además la revisión de Template, Core, módulos y huellas SHA-256 de los archivos fuente y de empaquetado. Las huellas detectan diferencias respecto a un inventario confiable; no son firma, autenticación ni control de acceso.
+Se aprueba la segunda: un empaquetador local explícito crea una carpeta nueva con Core y solo los módulos elegidos; el catálogo congelado de seis contratos está separado como referencia, no como seis autoridades activas. No instala módulos por inferencia ni crea un proyecto remoto. El perfil sigue siendo sintético, con ID `SYN-...`, permisos declarados vacíos, aprobación ficticia y un acta ficticia de inicialización. No contiene registros científicos de ejemplo ajenos; los registros especializados comienzan vacíos. La versión de Specification y el commit aprobado de fase 5 se fijan en el manifiesto; el inventario de distribución especifica además la revisión de Template, Core, módulos y huellas SHA-256 de los archivos fuente y de empaquetado. Las huellas detectan diferencias respecto a un inventario confiable; no son firma, autenticación ni control de acceso.
 
 ## Crear dos instancias locales
 
-Desde una copia confiable del repositorio de esta revisión candidata, con Python 3.12 y la dependencia indicada en requirements-dev.txt. Si aún no tienes la dependencia, instálala previamente en un entorno autorizado y aislado; ejecuta los comandos a continuación desde la raíz. Los destinos deben ser carpetas **inexistentes** cuyo directorio padre exista.
+Desde una copia confiable del repositorio de esta revisión aprobada, con Python 3.12 y la dependencia indicada en requirements-dev.txt. Si aún no tienes la dependencia, instálala previamente en un entorno autorizado y aislado; ejecuta los comandos a continuación desde la raíz. Los destinos deben ser carpetas **inexistentes** cuyo directorio padre exista.
 
 ```bash
 python tools/template_pack.py ../demo-alpha --id SYN-ALPHA
