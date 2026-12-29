@@ -1,0 +1,18 @@
+{
+  "objectives": [
+    "Demostrar que un inventario ficticio puede registrarse y recuperarse con referencias coherentes."
+  ],
+  "phase": "demostración sintética",
+  "summary": "Se fijó un criterio de clasificación y se registró la evidencia artificial.",
+  "next_steps": [
+    "Consultar DEC-001 y EV-001 si se requiere comprobar la procedencia.",
+    "Proponer una revisión del criterio sin sustituir la decisión vigente."
+  ],
+  "blockers": [],
+  "decision_refs": [
+    "DEC-001"
+  ],
+  "evidence_refs": [
+    "EV-001"
+  ]
+}
